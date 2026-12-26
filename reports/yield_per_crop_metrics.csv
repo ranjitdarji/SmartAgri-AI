@@ -1,0 +1,41 @@
+season,crop,n,actual_mean,pred_mean,mae_t_ha,median_ape_pct
+Kharif,Arhar/Tur,127,1.157,1.184,0.238,11.979
+Kharif,Bajra,98,1.671,1.439,0.358,18.283
+Kharif,Castor seed,111,2.099,1.848,0.335,13.12
+Kharif,Cotton(lint),120,0.435,0.532,0.237,29.912
+Kharif,Groundnut,128,2.305,1.647,0.74,30.59
+Kharif,Guar seed,78,0.809,1.32,0.53,86.009
+Kharif,Jowar,59,1.433,1.35,0.17,10.439
+Kharif,Maize,83,1.811,1.651,0.282,11.973
+Kharif,Moong(Green Gram),115,0.55,0.387,0.173,29.622
+Kharif,Moth,59,0.481,0.362,0.13,27.707
+Kharif,Other Cereals,21,0.679,0.709,0.127,14.2
+Kharif,Other Kharif pulses,47,0.632,0.558,0.1,11.227
+Kharif,Ragi,11,0.883,1.031,0.232,23.658
+Kharif,Rice,86,2.117,1.885,0.365,15.989
+Kharif,Sesamum,109,0.388,0.519,0.182,33.686
+Kharif,Soyabean,98,1.478,1.132,0.4,22.477
+Kharif,Tobacco,28,2.002,1.709,0.307,13.29
+Kharif,Urad,126,0.675,0.684,0.147,16.215
+Rabi,Gram,132,1.591,1.241,0.408,24.435
+Rabi,Jowar,47,1.269,1.305,0.178,9.44
+Rabi,Maize,78,2.565,2.35,0.381,10.343
+Rabi,Onion,113,28.243,26.72,2.515,6.509
+Rabi,Other Rabi pulses,52,0.862,0.874,0.228,18.453
+Rabi,Rapeseed & Mustard,89,1.914,1.797,0.205,8.533
+Rabi,Small millets,33,1.754,1.495,0.452,19.473
+Rabi,Tobacco,50,2.473,2.228,0.412,16.38
+Rabi,Wheat,128,3.17,2.953,0.312,7.053
+Summer,Bajra,118,2.873,2.82,0.229,6.014
+Summer,Groundnut,126,2.276,2.03,0.305,11.451
+Summer,Maize,65,2.164,2.147,0.391,11.33
+Summer,Moong(Green Gram),128,1.143,1.044,0.176,14.091
+Summer,Onion,69,26.861,26.571,2.078,6.687
+Summer,Rice,62,2.821,2.97,0.259,5.662
+Summer,Sesamum,105,0.701,0.683,0.154,19.082
+Summer,Urad,78,1.105,1.129,0.289,25.729
+Whole Year,Banana,42,75.632,72.08,5.656,5.377
+Whole Year,Dry chillies,5,2.618,1.109,1.509,56.612
+Whole Year,Garlic,95,7.348,6.348,1.05,13.628
+Whole Year,Potato,51,29.765,27.435,3.272,9.893
+Whole Year,Sugarcane,59,72.579,63.558,9.232,10.357
