@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 import faiss
-import google.generativeai as genai
+from google import genai
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
@@ -98,8 +98,7 @@ def configure_gemini(api_key: str | None = None):
     key = api_key or os.getenv("GEMINI_API_KEY", "").strip()
     if not key:
         raise ValueError("GEMINI_API_KEY not found. Add it to your .env file.")
-    genai.configure(api_key=key)
-    return genai.GenerativeModel(GEMINI_MODEL_NAME)
+    return genai.Client(api_key=key)
 
 
 def load_resources():
@@ -142,7 +141,7 @@ def _analyze_query(question: str, district: str | None, model) -> dict:
         "(for example: 'garlic na utpadan vadharva' -> target_crops: ['garlic'])."
     )
     try:
-        resp = model.generate_content(prompt)
+        resp = model.models.generate_content(model=GEMINI_MODEL_NAME, contents=prompt)
         data = _extract_json_block(resp.text or "")
         return {
             "english_query": str(data.get("english_query") or question).strip(),
@@ -311,7 +310,7 @@ def ask_agri_rag(question: str, language: str = "English", district: str | None 
         "ANSWER:"
     )
 
-    resp = model.generate_content(prompt)
+    resp = model.models.generate_content(model=GEMINI_MODEL_NAME, contents=prompt)
     return {
         "answer": (resp.text or "").strip(),
         "sources": hits,
@@ -345,5 +344,5 @@ def analyze_leaf_with_gemini_vision(
         "4. **Actionable Next Steps**: Practical immediate field steps (removing heavily infected leaves, avoiding overhead watering, safe bio/cultural care, and advising local KVK/agri-officer verification before chemical spray—no unsafe exact pesticide doses).\n"
         "Do NOT blindly claim the leaf is 'healthy' if you see brown edges, yellowing, spots, or chewing marks!"
     )
-    resp = model.generate_content([prompt, pil_image])
+    resp = model.models.generate_content(model=GEMINI_MODEL_NAME, contents=[prompt, pil_image])
     return (resp.text or "").strip()

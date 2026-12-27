@@ -1,7 +1,7 @@
 import os
 import requests
 from dotenv import load_dotenv
-import google.generativeai as genai
+from google import genai
 
 # .env file se API keys load karo
 load_dotenv()
@@ -10,11 +10,11 @@ OPENWEATHER_API_KEY = os.getenv("OPENWEATHER_API_KEY")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
 # Gemini AI configure karo (working free-tier model)
+GEMINI_MODEL_NAME = "gemini-3.5-flash-lite"
 if GEMINI_API_KEY:
-    genai.configure(api_key=GEMINI_API_KEY)
-    gemini_model = genai.GenerativeModel("gemini-3.5-flash-lite")
+    gemini_client = genai.Client(api_key=GEMINI_API_KEY)
 else:
-    gemini_model = None
+    gemini_client = None
 
 
 def get_live_weather(city: str) -> dict:
@@ -78,7 +78,7 @@ def get_ai_advice(
     Gemini AI se fasal ki bimari ka ilaaj, dawai aur bachav ke upay
     district, soil aur groundwater context ke saath Gujarati, Hindi ya English me batata hai.
     """
-    if not gemini_model:
+    if not gemini_client:
         return "Error: GEMINI_API_KEY .env file me nahi mili!"
 
     clean_disease = disease_name.replace("___", " - ").replace("_", " ")
@@ -110,7 +110,7 @@ Use clean bullet points and headings so any farmer can easily understand.
 """
 
     try:
-        response = gemini_model.generate_content(prompt)
+        response = gemini_client.models.generate_content(model=GEMINI_MODEL_NAME, contents=prompt)
         return response.text
     except Exception as e:
         return f"Failed to fetch AI-generated advice.: {e}"
@@ -129,7 +129,7 @@ def get_crop_advisory(
     Crop Recommendation module ke liye district, Soil Health Card (N, P, K, pH, EC),
     groundwater Dark Zone status aur regional signature crops ke basis par complete Kheti Plan deta hai.
     """
-    if not gemini_model:
+    if not gemini_client:
         return "Error: GEMINI_API_KEY not found in the .env file!"
 
     location_block = _build_location_block(profile)
@@ -186,7 +186,7 @@ Use crisp bullet points so any farmer can easily act on it.
 """
 
     try:
-        response = gemini_model.generate_content(prompt)
+        response = gemini_client.models.generate_content(model=GEMINI_MODEL_NAME, contents=prompt)
         return response.text
     except Exception as e:
         return f"Failed to fetch AI-powered crop recommendations.: {e}"
