@@ -164,7 +164,7 @@ SmartAgri_AI/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ranjitdarji/SmartAgri_AI.git
+git clone https://github.com/ranjitdarji/SmartAgri-AI.git
 cd SmartAgri_AI
 ```
 
