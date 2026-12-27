@@ -1,0 +1,1815 @@
+[
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r1",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 1",
+    "text": "[Table: Usda Soil Salinity] Geography: India | Category: USDA Soil Order | Metric: Inceptisols | Share Pct: 39.74 | Notes: Young to moderately developed soils; largest order nationally"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r2",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 2",
+    "text": "[Table: Usda Soil Salinity] Geography: India | Category: USDA Soil Order | Metric: Entisols | Share Pct: 28.08 | Notes: Weakly developed soils reshaped by river deposition/wind"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r3",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 3",
+    "text": "[Table: Usda Soil Salinity] Geography: India | Category: USDA Soil Order | Metric: Aridisols | Share Pct: 4.28 | Notes: Arid/desert soils"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r4",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 4",
+    "text": "[Table: Usda Soil Salinity] Geography: India | Category: USDA Soil Order | Metric: Oxisols | Share Pct: 0.0 | Area Mha: 0.0 | Notes: No true Oxisols reported in India by ICAR-NBSS&LUP"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r5",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 5",
+    "text": "[Table: Usda Soil Salinity] Geography: India | Category: Land Degradation | Metric: Total Degraded Land (ICAR-NRSC) | Share Pct: 30.0 | Area Mha: 120.0 | Notes: ICAR-NRSC harmonized 120 Mha; ISRO SAC ~30% of geographical area"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r6",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 6",
+    "text": "[Table: Usda Soil Salinity] Geography: India | Category: Salinity | Metric: Salt-Affected Soils (ICAR-CSSRI) | Share Pct: 100.0 | Area Mha: 6.73 | Notes: ICAR-JISCAR puts national total at 6.74 Mha"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r7",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 7",
+    "text": "[Table: Usda Soil Salinity] Geography: Gujarat | Category: Geography | Metric: Total Geographical Area | Share Pct: 100.0 | Area Mha: 19.6 | Notes: 60.5% under arid (24.9%) and semi-arid (35.6%) zones"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r8",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 8",
+    "text": "[Table: Usda Soil Salinity] Geography: Gujarat | Category: Climate Zone | Metric: Arid Landmass Share | Share Pct: 24.9 | Notes: Concentrated in Kachchh and North-West Gujarat"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r9",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 9",
+    "text": "[Table: Usda Soil Salinity] Geography: Gujarat | Category: Climate Zone | Metric: Semi-Arid Landmass Share | Share Pct: 35.6 | Notes: Saurashtra, North and Middle Gujarat"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r10",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 10",
+    "text": "[Table: Usda Soil Salinity] Geography: Gujarat | Category: USDA Soil Order | Metric: Inceptisols | Share Pct: 51.7 | Area Mha: 10.14 | Notes: Central Gujarat alluvial belt and medium-depth peninsular soils"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r11",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 11",
+    "text": "[Table: Usda Soil Salinity] Geography: Gujarat | Category: USDA Soil Order | Metric: Aridisols | Share Pct: 10.34 | Notes: More than double India's 4.28% share"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r12",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 12",
+    "text": "[Table: Usda Soil Salinity] Geography: Gujarat | Category: USDA Soil Order | Metric: Vertisols | Share Pct: 9.58 | Area Mha: 1.88 | Notes: Deep-cracking black clay; South/Central Gujarat & Saurashtra"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r13",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 13",
+    "text": "[Table: Usda Soil Salinity] Geography: Gujarat | Category: USDA Soil Order | Metric: Alfisols | Share Pct: 0.52 | Notes: Weathered red soils"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r14",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 14",
+    "text": "[Table: Usda Soil Salinity] Geography: Gujarat | Category: USDA Soil Order | Metric: Others (Salt flats, marshes, water, rock) | Share Pct: 14.96 | Notes: Great & Little Rann of Kachchh, mangroves, water bodies, rock outcrops"
+  },
+  {
+    "id": "csv::01_usda_soil_salinity.csv::r15",
+    "type": "csv",
+    "source": "01_usda_soil_salinity.csv",
+    "location": "Row 15",
+    "text": "[Table: Usda Soil Salinity] Geography: Gujarat | Category: Salinity | Metric: Salt-Affected Soils (ICAR-CSSRI) | Share Pct: 33.0 | Area Mha: 2.22 | Notes: 33.0% of India's 6.73 Mha; ICAR-JISCAR estimates 2.105 Mha (31.2%)"
+  },
+  {
+    "id": "csv::02_india_icar_soils.csv::r1",
+    "type": "csv",
+    "source": "02_india_icar_soils.csv",
+    "location": "Row 1",
+    "text": "[Table: India Icar Soils] Soil Group: Alluvial Soil | Area Share Min Pct: 40.0 | Area Share Max Pct: 45.6 | Dominant Usda Orders: Entisols, Inceptisols, Alfisols | Dominant Clay Mineral: Illite | Ph Reaction: Variable (Neutral to slightly alkaline) | Rich In: Potash, Lime | Deficient In: Nitrogen, Phosphorus, Humus | Subtypes Features: Khadar (new fertile floodplain), Bhangar (older terrace with kankar nodules) | Key Indian Regions: Indo-Gangetic Plains (Punjab, Haryana, UP, Bihar, WB, Assam), Coastal deltas, Central Gujarat | Primary Crops: Wheat, Rice, Sugarcane, Potato, Jute, Tobacco, Pulses | Core Agronomic Constraint: Waterlogging and secondary salinity in canal commands; topsoil loss to brick kilns"
+  },
+  {
+    "id": "csv::02_india_icar_soils.csv::r2",
+    "type": "csv",
+    "source": "02_india_icar_soils.csv",
+    "location": "Row 2",
+    "text": "[Table: India Icar Soils] Soil Group: Red & Yellow Soil | Area Share Min Pct: 10.6 | Area Share Max Pct: 28.0 | Dominant Usda Orders: Alfisols, Ultisols, Inceptisols | Dominant Clay Mineral: Kaolinite | Ph Min: 6.0 | Ph Max: 7.0 | Ph Reaction: Slightly acidic to neutral | Cec Min Meq 100G: 5.0 | Cec Max Meq 100G: 15.0 | Rich In: Iron, Manganese | Deficient In: Nitrogen, Phosphorus, Humus | Subtypes Features: Coarse porous texture (high sand); red from anhydrous iron oxide, yellow when hydrated (~18.5% typical share) | Key Indian Regions: Eastern & Southern Peninsular India (TN, Karnataka, AP, Odisha, Chhattisgarh, Jharkhand) | Primary Crops: Millets, Groundnut, Pulses, Oilseeds, Irrigated Rice, Tobacco | Core Agronomic Constraint: High phosphorus fixation (kaolinite + Fe/Al oxides); rapid moisture loss and low nutrient retention"
+  },
+  {
+    "id": "csv::02_india_icar_soils.csv::r3",
+    "type": "csv",
+    "source": "02_india_icar_soils.csv",
+    "location": "Row 3",
+    "text": "[Table: India Icar Soils] Soil Group: Black Soil (Regur) | Area Share Min Pct: 15.0 | Area Share Max Pct: 16.6 | Dominant Usda Orders: Vertisols, Vertic Inceptisols | Dominant Clay Mineral: Montmorillonite (Smectite) | Ph Min: 7.5 | Ph Max: 8.5 | Ph Reaction: Alkaline | Cec Min Meq 100G: 40.0 | Cec Max Meq 100G: 60.0 | Rich In: Lime, Iron, Magnesium, Alumina | Deficient In: Nitrogen, Phosphorus, Organic Matter | Subtypes Features: Dark color from titaniferous magnetite (not humus); deep moisture retention; self-ploughing shrinkage cracks | Key Indian Regions: Deccan Trap basalt plateau: Maharashtra, MP, Gujarat, Telangana, Karnataka, AP | Primary Crops: Cotton, Soybean, Jowar, Wheat, Groundnut, Sugarcane, Citrus | Core Agronomic Constraint: Sticky and unworkable when wet; poor drainage; deep shrinkage cracks when dry"
+  },
+  {
+    "id": "csv::02_india_icar_soils.csv::r4",
+    "type": "csv",
+    "source": "02_india_icar_soils.csv",
+    "location": "Row 4",
+    "text": "[Table: India Icar Soils] Soil Group: Forest & Mountain Soil | Area Share Min Pct: 8.67 | Area Share Max Pct: 8.67 | Dominant Usda Orders: Inceptisols, Entisols, Alfisols, Mollisols | Dominant Clay Mineral: Illite | Ph Reaction: Acidic under forest cover | Rich In: Humus (under forest cover) | Deficient In: Potash, Lime, Phosphorus | Subtypes Features: ~28.56 Mha; heterogeneous (loamy/silty in valleys, coarse on upper slopes) | Key Indian Regions: Himalayas (J&K, HP, Uttarakhand), NE Hills, Western & Eastern Ghats (>900 m) | Primary Crops: Apples, Walnuts, Tea, Coffee, Spices (Cardamom), Saffron, Maize | Core Agronomic Constraint: Severe slope erosion; acidic reaction; shallow depth on steep gradients"
+  },
+  {
+    "id": "csv::02_india_icar_soils.csv::r5",
+    "type": "csv",
+    "source": "02_india_icar_soils.csv",
+    "location": "Row 5",
+    "text": "[Table: India Icar Soils] Soil Group: Arid / Desert Soil | Area Share Min Pct: 4.3 | Area Share Max Pct: 8.0 | Dominant Usda Orders: Aridisols, Entisols | Dominant Clay Mineral: Low clay (<8-10%) | Ph Min: 8.0 | Ph Max: 8.5 | Ph Reaction: Alkaline | Rich In: Soluble salts, Normal Phosphate | Deficient In: Humus, Moisture, Nitrogen | Subtypes Features: 90-95% wind-deposited sand; subsurface kankar (calcium carbonate) pans | Key Indian Regions: Western Rajasthan, North-West Gujarat (Kachchh, Banaskantha), Southern Punjab, Western Haryana | Primary Crops: Bajra, Guar, Moth Bean, Barley, Castor, Cumin, Mustard (irrigated) | Core Agronomic Constraint: Extreme moisture deficit, high evaporation, salinity, hard subsurface kankar pans"
+  },
+  {
+    "id": "csv::02_india_icar_soils.csv::r6",
+    "type": "csv",
+    "source": "02_india_icar_soils.csv",
+    "location": "Row 6",
+    "text": "[Table: India Icar Soils] Soil Group: Laterite Soil | Area Share Min Pct: 2.5 | Area Share Max Pct: 7.5 | Dominant Usda Orders: Ultisols, Alfisols, Inceptisols | Dominant Clay Mineral: Kaolinite | Ph Min: 5.0 | Ph Max: 6.0 | Ph Reaction: Acidic | Rich In: Iron and Aluminium oxides | Deficient In: Silica, Lime, Organic Matter, Nutrients | Subtypes Features: ~3.7% typical share; intense leaching; hardens brick-like on drying | Key Indian Regions: Western & Eastern Ghats, Kerala, Karnataka, Odisha, Assam, Meghalaya, pockets of Dang/Valsad | Primary Crops: Cashew, Tea, Coffee, Rubber, Tapioca, Ragi | Core Agronomic Constraint: Extreme nutrient leaching, acidity, low organic fertility"
+  },
+  {
+    "id": "csv::02_india_icar_soils.csv::r7",
+    "type": "csv",
+    "source": "02_india_icar_soils.csv",
+    "location": "Row 7",
+    "text": "[Table: India Icar Soils] Soil Group: Saline & Alkaline Soil | Area Share Min Pct: 1.0 | Area Share Max Pct: 2.0 | Dominant Usda Orders: Intrazonal (Salt-affected phases) | Dominant Clay Mineral: Mixed | Ph Min: 8.5 | Ph Reaction: Strongly alkaline (Sodic pH >8.5) | Rich In: Sodium, Magnesium, Potassium salts | Deficient In: Nitrogen, Calcium | Subtypes Features: ~6.73-6.74 Mha; Usar/Reh/Kallar/Kharopat; Saline EC >4 dS/m; Sodic ESP >15 | Key Indian Regions: Gujarat (Rann, Bhal, coastal Saurashtra), UP, Punjab, Haryana, Rajasthan, Sundarbans | Primary Crops: Barren unless reclaimed; salt-tolerant desi cotton, wheat, dill, Salvadora | Core Agronomic Constraint: Osmotic stress and sodium toxicity; needs gypsum, subsurface drainage, or salt-tolerant genetics"
+  },
+  {
+    "id": "csv::02_india_icar_soils.csv::r8",
+    "type": "csv",
+    "source": "02_india_icar_soils.csv",
+    "location": "Row 8",
+    "text": "[Table: India Icar Soils] Soil Group: Peaty & Marshy Soil | Area Share Min Pct: 1.0 | Area Share Max Pct: 2.0 | Dominant Usda Orders: Histosols | Dominant Clay Mineral: Organic/Peat | Ph Min: 3.9 | Ph Max: 3.9 | Ph Reaction: Strongly acidic (~3.9) | Rich In: Organic Matter (10%-50%) | Deficient In: Potash, Phosphate | Subtypes Features: Heavy, dark, waterlogged; locally Kari soil in Kerala | Key Indian Regions: Kerala (Kuttanad/Alappuzha), Sundarbans (WB), coastal Odisha, pockets of Bihar/Uttarakhand | Primary Crops: Paddy (after water recedes), Jute, Mangroves | Core Agronomic Constraint: Extreme acidity, waterlogging, seasonal submergence"
+  },
+  {
+    "id": "csv::03_gujarat_agro_zones.csv::r1",
+    "type": "csv",
+    "source": "03_gujarat_agro_zones.csv",
+    "location": "Row 1",
+    "text": "[Table: Gujarat Agro Zones] Zone Code: Zone I | Zone Name: South Gujarat (Heavy Rainfall & Hilly) | Core Districts Talukas: Dang, Valsad, Eastern Navsari, Tapi (Vyara, Songadh, Uchchhal, Valod), Mahuva (Surat) | Climate Type: Semi-arid to dry sub-humid | Rainfall Min Mm: 1500 | Rainy Days Avg: 63.0 | Rainfall Cv Pct: 40.0 | Dominant Soil Types: Deep black with coastal alluvial, lateritic, and shallow hill/forest soils | Fertility N: Poor | Fertility P: Medium | Fertility K: Medium | Signature Crops: Paddy, Cotton, Sorghum, Ragi/Hill Millets, Vegetables, Mango, Sapota (Chikoo)"
+  },
+  {
+    "id": "csv::03_gujarat_agro_zones.csv::r2",
+    "type": "csv",
+    "source": "03_gujarat_agro_zones.csv",
+    "location": "Row 2",
+    "text": "[Table: Gujarat Agro Zones] Zone Code: Zone II | Zone Name: South Gujarat | Core Districts Talukas: Navsari, Gandevi, Surat (Kamrej, Bardoli, Palsana, Mandvi), Nizar (Tapi), Bharuch (Ankleshwar, Valia, Jhagadia), Narmada | Climate Type: Semi-arid to dry sub-humid | Rainfall Min Mm: 1000 | Rainfall Max Mm: 1500.0 | Dominant Soil Types: Very deep black clayey | Fertility N: Poor | Fertility P: Medium | Fertility K: Medium | Signature Crops: Sugarcane, Banana, Paddy, Cotton, Wheat, Horticultural crops"
+  },
+  {
+    "id": "csv::03_gujarat_agro_zones.csv::r3",
+    "type": "csv",
+    "source": "03_gujarat_agro_zones.csv",
+    "location": "Row 3",
+    "text": "[Table: Gujarat Agro Zones] Zone Code: Zone III | Zone Name: Middle Gujarat | Core Districts Talukas: Panchmahal, Dahod, Chhota Udepur, Mahisagar, Vadodara, Bharuch (Amod, Jambusar), Borsad (Anand) | Climate Type: Semi-arid | Rainfall Min Mm: 800 | Rainfall Max Mm: 1000.0 | Dominant Soil Types: Deep black, medium black to loamy sand (Goradu) | Fertility N: Low | Fertility P: Medium | Fertility K: High | Signature Crops: Cotton, Tobacco, Maize (tribal belt), Pearl Millet, Paddy, Pulses, Banana, Sugarcane"
+  },
+  {
+    "id": "csv::03_gujarat_agro_zones.csv::r4",
+    "type": "csv",
+    "source": "03_gujarat_agro_zones.csv",
+    "location": "Row 4",
+    "text": "[Table: Gujarat Agro Zones] Zone Code: Zone IV | Zone Name: North Gujarat | Core Districts Talukas: Sabarkantha, Aravalli, Mehsana, Gandhinagar, Kheda, Anand (most), East Patan, Banaskantha (Deesa, Palanpur, Dhanera, Vadgam, Danta), parts of Ahmedabad | Climate Type: Arid to semi-arid | Rainfall Min Mm: 625 | Rainfall Max Mm: 875.0 | Dominant Soil Types: Sandy loam (Goradu) to sandy | Fertility N: Poor | Fertility P: Medium | Fertility K: Medium | Signature Crops: Potato, Castor, Cumin, Fennel, Isabgol, Tobacco, Mustard, Wheat, Bajra, Vegetables"
+  },
+  {
+    "id": "csv::03_gujarat_agro_zones.csv::r5",
+    "type": "csv",
+    "source": "03_gujarat_agro_zones.csv",
+    "location": "Row 5",
+    "text": "[Table: Gujarat Agro Zones] Zone Code: Zone V | Zone Name: North-West Arid Zone | Core Districts Talukas: Kachchh, Vav-Tharad (34th district carved Oct 2025 from Banaskantha), West Patan (Sami, Harij, Radhanpur, Santalpur), North Surendranagar (Halvad, Dhrangadhra, Dasada), Maliya (Morbi), Viramgam (Ahmedabad) | Climate Type: Arid to semi-arid | Rainfall Min Mm: 250 | Rainfall Max Mm: 500.0 | Rainy Days Avg: 18.0 | Rainfall Cv Pct: 60.3 | Dominant Soil Types: Sandy and saline (Aridisols / coastal & Rann fringes) | Fertility N: Low | Fertility P: Low | Signature Crops: Date Palms (Kachchhi Kharek), Castor, Cotton, Groundnut, Cumin, Pomegranate, Bajra, Guar"
+  },
+  {
+    "id": "csv::03_gujarat_agro_zones.csv::r6",
+    "type": "csv",
+    "source": "03_gujarat_agro_zones.csv",
+    "location": "Row 6",
+    "text": "[Table: Gujarat Agro Zones] Zone Code: Zone VI | Zone Name: North Saurashtra | Core Districts Talukas: Jamnagar, Devbhumi Dwarka, Morbi (most), Rajkot (most), Surendranagar (Wadhwan, Chotila, Muli, Sayla), Botad | Climate Type: Dry sub-humid / semi-arid | Rainfall Min Mm: 400 | Rainfall Max Mm: 700.0 | Dominant Soil Types: Shallow to medium black | Fertility N: Medium-High | Fertility P: Low | Fertility K: Low-Medium | Signature Crops: Groundnut, Cotton, Cumin, Sesame, Wheat, Pulses, Pearl Millet"
+  },
+  {
+    "id": "csv::03_gujarat_agro_zones.csv::r7",
+    "type": "csv",
+    "source": "03_gujarat_agro_zones.csv",
+    "location": "Row 7",
+    "text": "[Table: Gujarat Agro Zones] Zone Code: Zone VII | Zone Name: South Saurashtra | Core Districts Talukas: Junagadh, Gir Somnath, Amreli, Porbandar, Southern Bhavnagar (Mahuva, Talaja, Palitana, Sihor), Southern Rajkot (Gondal, Jetpur, Dhoraji, Upleta) | Climate Type: Dry sub-humid | Rainfall Min Mm: 625 | Rainfall Max Mm: 750.0 | Dominant Soil Types: Shallow to medium black and calcareous | Fertility N: Medium-High | Fertility P: Low | Fertility K: High | Signature Crops: Groundnut, Cotton, Gir Kesar Mango, Onion, Garlic, Wheat, Coriander, Sugarcane, Coconut"
+  },
+  {
+    "id": "csv::03_gujarat_agro_zones.csv::r8",
+    "type": "csv",
+    "source": "03_gujarat_agro_zones.csv",
+    "location": "Row 8",
+    "text": "[Table: Gujarat Agro Zones] Zone Code: Zone VIII | Zone Name: Bhal & Coastal Area | Core Districts Talukas: Gulf of Khambhat rim: Dholka & Dhandhuka (Ahmedabad), Vallabhipur & Bhavnagar, Limbdi (Surendranagar), Olpad (Surat), Hansot & Vagra (Bharuch), coastal Anand | Climate Type: Semi-arid to dry sub-humid | Rainfall Min Mm: 625 | Rainfall Max Mm: 1000.0 | Dominant Soil Types: Medium black, poorly drained and saline/sodic | Fertility N: Poor | Fertility P: Medium | Fertility K: Medium | Signature Crops: Rainfed Bhalia Durum Wheat, Salt-tolerant Desi Cotton, Sorghum, Dill, Pearl Millet"
+  },
+  {
+    "id": "csv::04_gujarat_local_soils.csv::r1",
+    "type": "csv",
+    "source": "04_gujarat_local_soils.csv",
+    "location": "Row 1",
+    "text": "[Table: Gujarat Local Soils] Local Soil System: Alluvial Goradu & Bhatha | Usda Classification: Typic Haplustepts (Goradu) | Gujarat Regions: Central & North Gujarat (Charotar: Anand, Kheda, Vadodara; Banaskantha, Mehsana) | Physical Chemical Properties: Bhatha = newer floodplain silt; Goradu = very deep light-brown sandy loam (~81% sand, ~10% clay in Charotar); drains cleanly, resists compaction; Rhizobium thermal death point 58 deg C | Best Suited Crops: Tobacco, Banana, Potato, Vegetables, Orchards, Spices | Key Limitation: High sand fraction limits water storage and microbial thermal tolerance"
+  },
+  {
+    "id": "csv::04_gujarat_local_soils.csv::r2",
+    "type": "csv",
+    "source": "04_gujarat_local_soils.csv",
+    "location": "Row 2",
+    "text": "[Table: Gujarat Local Soils] Local Soil System: Clayey Alluvial Paddy Lowlands | Usda Classification: Fine-textured Alluvial Inceptisols | Gujarat Regions: Low-lying pockets in Kheda, Anand, Vadodara, Bharuch, Surat, Navsari, Valsad | Physical Chemical Properties: Finer clayey texture capable of holding standing water under canal and well irrigation | Best Suited Crops: Paddy (Rice) | Key Limitation: Requires drainage management for non-paddy crops"
+  },
+  {
+    "id": "csv::04_gujarat_local_soils.csv::r3",
+    "type": "csv",
+    "source": "04_gujarat_local_soils.csv",
+    "location": "Row 3",
+    "text": "[Table: Gujarat Local Soils] Local Soil System: Deep, Medium & Shallow Black (Regur / Kali) | Usda Classification: Vertisols & Vertic Inceptisols | Gujarat Regions: Deep: South Gujarat (Surat, Bharuch, Navsari); Shallow-Medium Calcareous: Saurashtra | Physical Chemical Properties: Weathered Deccan basalt; high moisture retention in deep clays (Bharuch Rhizobium thermal death 60 deg C); Saurashtra soils are calcareous and neutral-to-alkaline | Best Suited Crops: Cotton, Groundnut, Sugarcane, Onion, Garlic, Gir Kesar Mango, Wheat | Key Limitation: Shallow Saurashtra profiles store less subsoil water during dry spells; calcareous high pH locks Iron"
+  },
+  {
+    "id": "csv::04_gujarat_local_soils.csv::r4",
+    "type": "csv",
+    "source": "04_gujarat_local_soils.csv",
+    "location": "Row 4",
+    "text": "[Table: Gujarat Local Soils] Local Soil System: Saline-Sodic Bhal & Coastal Kharopat | Usda Classification: Salt-affected phases (Saline/Sodic) | Gujarat Regions: Bhal depression (Ahmedabad, Bhavnagar, Surendranagar, Anand, Bharuch), Bara tract, Coastal Saurashtra, Rann fringes of Kachchh | Physical Chemical Properties: Poorly drained black or sandy soils with high subsurface salinity, tidal ingress, or sodicity | Best Suited Crops: Conserved-moisture Bhalia Durum Wheat (GW-1), Salt-tolerant Desi Cotton (G. Cot. 23), Dill, Salvadora | Key Limitation: High EC/sodicity prevents conventional irrigated farming without drainage or salt-tolerant genetics"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r1",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 1",
+    "text": "[Table: India Crop Production] Crop Group: Total Foodgrains | Unit: Million Tonnes | India 2024 25: 357.73 | India 2025 26: 378.54 | Yoy Change Pct: 5.8 | Rank1 State: Uttar Pradesh | Rank1 Output: 63.85 | Rank1 Share Pct: 17.85 | Rank2 State: Madhya Pradesh | Rank2 Output: 46.63 | Rank2 Share Pct: 13.04 | Rank3 State: Punjab | Rank3 Output: 32.78 | Rank3 Share Pct: 9.16 | Dominant Soil Climate: Alluvial plains & irrigated black-soil basins"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r2",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 2",
+    "text": "[Table: India Crop Production] Crop Group: Rice | Unit: Million Tonnes | India 2024 25: 150.18 | India 2025 26: 155.15 | Yoy Change Pct: 3.3 | Global Rank: 1.0 | Rank1 State: Uttar Pradesh | Rank1 Output: 20.76 | Rank1 Share Pct: 13.82 | Rank2 State: Telangana | Rank2 Output: 17.45 | Rank2 Share Pct: 11.62 | Rank3 State: West Bengal | Rank3 Output: 16.02 | Rank3 Share Pct: 10.66 | Dominant Soil Climate: Clayey-loam alluvium, deltas; high water/rainfall"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r3",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 3",
+    "text": "[Table: India Crop Production] Crop Group: Wheat | Unit: Million Tonnes | India 2024 25: 117.95 | India 2025 26: 122.06 | Yoy Change Pct: 3.5 | Global Rank: 2.0 | Rank1 State: Uttar Pradesh | Rank1 Output: 35.65 | Rank1 Share Pct: 30.23 | Rank2 State: Madhya Pradesh | Rank2 Output: 24.51 | Rank2 Share Pct: 20.78 | Rank3 State: Punjab | Rank3 Output: 17.99 | Rank3 Share Pct: 15.25 | Dominant Soil Climate: Fertile loamy alluvium & Malwa black soil; cool rabi winter"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r4",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 4",
+    "text": "[Table: India Crop Production] Crop Group: Maize | Unit: Million Tonnes | India 2024 25: 43.41 | India 2025 26: 55.03 | Yoy Change Pct: 26.8 | Rank1 State: Madhya Pradesh | Rank1 Output: 6.64 | Rank1 Share Pct: 15.3 | Rank2 State: Karnataka | Rank2 Output: 6.19 | Rank2 Share Pct: 14.26 | Rank3 State: Bihar | Rank3 Output: 5.47 | Rank3 Share Pct: 12.6 | Dominant Soil Climate: Well-drained loams, mixed red-black & alluvial plains"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r5",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 5",
+    "text": "[Table: India Crop Production] Crop Group: Nutri / Coarse Cereals | Unit: Million Tonnes | India 2024 25: 63.92 | India 2025 26: 74.08 | Yoy Change Pct: 15.9 | Global Rank: 1.0 | Rank1 State: Rajasthan | Rank1 Output: 9.45 | Rank1 Share Pct: 14.78 | Rank2 State: Karnataka | Rank2 Output: 8.59 | Rank2 Share Pct: 13.44 | Rank3 State: Madhya Pradesh | Rank3 Output: 7.78 | Rank3 Share Pct: 12.17 | Dominant Soil Climate: Sandy arid & shallow red/black rainfed soils (Millets: 18.59 -> 17.21 MT)"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r6",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 6",
+    "text": "[Table: India Crop Production] Crop Group: Total Pulses | Unit: Million Tonnes | India 2024 25: 25.68 | India 2025 26: 27.24 | Yoy Change Pct: 6.1 | Global Rank: 1.0 | Rank1 State: Madhya Pradesh | Rank1 Output: 5.24 | Rank1 Share Pct: 20.4 | Rank2 State: Maharashtra | Rank2 Output: 5.04 | Rank2 Share Pct: 19.63 | Rank3 State: Rajasthan | Rank3 Output: 3.93 | Rank3 Share Pct: 15.3 | Dominant Soil Climate: Semi-arid black, red-yellow & residual-moisture soils"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r7",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 7",
+    "text": "[Table: India Crop Production] Crop Group: Gram (Chickpea) | Unit: Million Tonnes | Rank1 State: Maharashtra | Rank1 Output: 2.96 | Rank1 Share Pct: 26.67 | Dominant Soil Climate: Deccan black soil; Maharashtra overtook MP in 2024-25"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r8",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 8",
+    "text": "[Table: India Crop Production] Crop Group: Groundnut | Unit: Million Tonnes | India 2024 25: 11.94 | India 2025 26: 13.17 | Yoy Change Pct: 10.3 | Global Rank: 2.0 | Rank1 State: Gujarat | Rank1 Output: 5.22 | Rank1 Share Pct: 43.72 | Rank2 State: Rajasthan | Rank2 Output: 2.14 | Rank2 Share Pct: 17.89 | Rank3 State: Madhya Pradesh | Rank3 Output: 1.55 | Rank3 Share Pct: 12.99 | Dominant Soil Climate: Shallow-to-medium calcareous black & sandy loam"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r9",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 9",
+    "text": "[Table: India Crop Production] Crop Group: Soybean | Unit: Million Tonnes | India 2024 25: 15.27 | India 2025 26: 12.64 | Yoy Change Pct: -17.2 | Rank1 State: Maharashtra | Rank1 Output: 7.37 | Rank1 Share Pct: 48.27 | Rank2 State: Madhya Pradesh | Rank2 Output: 5.38 | Rank2 Share Pct: 35.27 | Rank3 State: Rajasthan | Rank3 Output: 1.18 | Rank3 Share Pct: 7.7 | Dominant Soil Climate: Medium-to-deep Deccan black soil (kharif rainfed)"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r10",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 10",
+    "text": "[Table: India Crop Production] Crop Group: Rapeseed & Mustard | Unit: Million Tonnes | India 2024 25: 12.67 | India 2025 26: 13.77 | Yoy Change Pct: 8.7 | Rank1 State: Rajasthan | Rank1 Output: 5.42 | Rank1 Share Pct: 42.79 | Rank2 State: Uttar Pradesh | Rank2 Output: 2.41 | Rank2 Share Pct: 19.02 | Rank3 State: Haryana | Rank3 Output: 1.43 | Rank3 Share Pct: 11.32 | Dominant Soil Climate: Semi-arid sandy loam & alluvial plains (rabi)"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r11",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 11",
+    "text": "[Table: India Crop Production] Crop Group: Total Oilseeds | Unit: Million Tonnes | India 2024 25: 42.99 | India 2025 26: 43.26 | Yoy Change Pct: 0.6 | Rank1 State: Rajasthan | Rank1 Output: 9.2 | Rank1 Share Pct: 21.41 | Rank2 State: Madhya Pradesh | Rank2 Output: 8.25 | Rank2 Share Pct: 19.19 | Rank3 State: Maharashtra | Rank3 Output: 7.79 | Rank3 Share Pct: 18.13 | Dominant Soil Climate: Semi-arid & arid tracts across West & Central India"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r12",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 12",
+    "text": "[Table: India Crop Production] Crop Group: Sugarcane | Unit: Million Tonnes | India 2024 25: 454.61 | India 2025 26: 503.73 | Yoy Change Pct: 10.8 | Global Rank: 2.0 | Rank1 State: Uttar Pradesh | Rank1 Output: 220.8 | Rank1 Share Pct: 48.57 | Rank2 State: Maharashtra | Rank2 Output: 109.97 | Rank2 Share Pct: 24.19 | Rank3 State: Karnataka | Rank3 Output: 48.06 | Rank3 Share Pct: 10.57 | Dominant Soil Climate: Deep alluvial & irrigated black soils"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r13",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 13",
+    "text": "[Table: India Crop Production] Crop Group: Cotton | Unit: Lakh Bales (170 kg) | India 2024 25: 297.24 | India 2025 26: 280.06 | Yoy Change Pct: -5.8 | Global Rank: 2.0 | Rank1 State: Maharashtra | Rank1 Output: 73.7 | Rank1 Share Pct: 24.8 | Rank2 State: Gujarat | Rank2 Output: 71.6 | Rank2 Share Pct: 24.08 | Rank3 State: Telangana | Rank3 Output: 57.9 | Rank3 Share Pct: 19.47 | Dominant Soil Climate: Black cotton (Regur) soil; 180-200 frost-free days"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r14",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 14",
+    "text": "[Table: India Crop Production] Crop Group: Jute & Mesta | Unit: Lakh Bales (180 kg) | India 2024 25: 88.02 | India 2025 26: 94.28 | Yoy Change Pct: 7.1 | Global Rank: 1.0 | Rank1 State: West Bengal | Rank1 Output: 70.3 | Rank1 Share Pct: 79.85 | Rank2 State: Bihar | Rank2 Output: 8.5 | Rank2 Share Pct: 9.62 | Rank3 State: Assam | Rank3 Output: 7.3 | Rank3 Share Pct: 8.29 | Dominant Soil Climate: Humid deltaic & floodplain alluvium"
+  },
+  {
+    "id": "csv::05_india_crop_production.csv::r15",
+    "type": "csv",
+    "source": "05_india_crop_production.csv",
+    "location": "Row 15",
+    "text": "[Table: India Crop Production] Crop Group: Horticulture (Total) | Unit: Million Tonnes | India 2024 25: 370.74 | India 2025 26: 386.92 | Yoy Change Pct: 4.36 | Global Rank: 2.0 | Rank1 State: UP/MH/AP/WB (by crop) | Dominant Soil Climate: Diverse micro-climates, well-drained loams, drip irrigation (Area: 301.36 -> 297.21 lakh ha; Spices: 12.35 MT)"
+  },
+  {
+    "id": "csv::06_gujarat_regions_crops.csv::r1",
+    "type": "csv",
+    "source": "06_gujarat_regions_crops.csv",
+    "location": "Row 1",
+    "text": "[Table: Gujarat Regions Crops] Region: Saurashtra | Agro Climatic Zones: Zone VI, Zone VII | Flagship Crops: Groundnut, Cotton, Onion, Garlic, Gir Kesar Mango, Coriander, Sesame, Wheat | Leading Districts: Rajkot, Junagadh, Jamnagar, Devbhumi Dwarka, Amreli, Bhavnagar, Surendranagar, Gir Somnath, Morbi, Botad | Gi Tags Hubs: Gir Kesar Mango (Talala-Gir) | Soil Climate Notes: Shallow-to-medium black & calcareous soils; 43.72% of India's groundnut; 8.48% of India's onions (#3)"
+  },
+  {
+    "id": "csv::06_gujarat_regions_crops.csv::r2",
+    "type": "csv",
+    "source": "06_gujarat_regions_crops.csv",
+    "location": "Row 2",
+    "text": "[Table: Gujarat Regions Crops] Region: North Gujarat | Agro Climatic Zones: Zone IV, East Zone V | Flagship Crops: Potato (Processing), Castor, Cumin (Jeera), Fennel (Saunf), Isabgol, Mustard, Bajra, Dairy | Leading Districts: Banaskantha, Vav-Tharad, Sabarkantha, Aravalli, Mehsana, Patan, Gandhinagar | Gi Tags Hubs: Unjha APMC (Asia's largest spice mandi), Unjha Cumin GI (Mar 2026), Deesa Bataka Nagari, Banas Dairy | Soil Climate Notes: Deep loose sandy loam + drip irrigation; #1 processed potato hub; Sabarkantha 34.13 t/ha (#1 yield in India); 76.25% India castor"
+  },
+  {
+    "id": "csv::06_gujarat_regions_crops.csv::r3",
+    "type": "csv",
+    "source": "06_gujarat_regions_crops.csv",
+    "location": "Row 3",
+    "text": "[Table: Gujarat Regions Crops] Region: Central / Middle Gujarat | Agro Climatic Zones: Zone III, East Zone IV | Flagship Crops: Tobacco, Banana, Paddy, Cotton, Maize, Pulses (Tur), Vegetables | Leading Districts: Anand, Kheda, Vadodara, Bharuch, Panchmahal, Dahod, Chhota Udepur, Mahisagar | Gi Tags Hubs: Charotar Goradu belt, Amul/Anand Dairy Hub | Soil Climate Notes: Goradu sandy loams anchor 45.1% India tobacco; Bharuch banana yield 71.2 t/ha; Kheda-Anand clayey lowlands anchor 2.44 MT rice; tribal hills maize cluster"
+  },
+  {
+    "id": "csv::06_gujarat_regions_crops.csv::r4",
+    "type": "csv",
+    "source": "06_gujarat_regions_crops.csv",
+    "location": "Row 4",
+    "text": "[Table: Gujarat Regions Crops] Region: South Gujarat | Agro Climatic Zones: Zone I, Zone II | Flagship Crops: Sugarcane, Paddy, Banana, Mango, Chikoo (Sapota), Fresh Vegetables, Natural-Farmed Millets | Leading Districts: Surat, Navsari, Valsad, Tapi, Bharuch, Narmada, Dang | Gi Tags Hubs: Amalsad Chikoo (Navsari), Bardoli Cooperative Sugar Mill (10,000 TCD), Dang 100% Natural Farming District | Soil Climate Notes: High rainfall (1,000 to >=1,500 mm), perennial rivers (Tapi, Narmada), deep black clays; 13.71 MT sugarcane"
+  },
+  {
+    "id": "csv::06_gujarat_regions_crops.csv::r5",
+    "type": "csv",
+    "source": "06_gujarat_regions_crops.csv",
+    "location": "Row 5",
+    "text": "[Table: Gujarat Regions Crops] Region: Kachchh & NW Arid | Agro Climatic Zones: Zone V | Flagship Crops: Date Palms (Kachchhi Kharek), Castor, Pomegranate, Sesame, Cumin, Kesar Mango, Salt (non-crop) | Leading Districts: Kachchh, Vav-Tharad, West Patan, North Surendranagar | Gi Tags Hubs: Kachchhi Kharek GI (Jan 2024), Little Rann Salt (87.4% India share) | Soil Climate Notes: Extreme heat & arid sandy-saline soils; >85% of India's date palms (~2M palms); highest castor net income/ha in Gujarat"
+  },
+  {
+    "id": "csv::06_gujarat_regions_crops.csv::r6",
+    "type": "csv",
+    "source": "06_gujarat_regions_crops.csv",
+    "location": "Row 6",
+    "text": "[Table: Gujarat Regions Crops] Region: Bhal & Coastal Belt | Agro Climatic Zones: Zone VIII | Flagship Crops: Bhalia Durum Wheat, Salt-Tolerant Desi Cotton, Sorghum, Dill, Salvadora | Leading Districts: Ahmedabad (Dholka, Dhandhuka), Bhavnagar (Vallabhipur), Surendranagar (Limbdi), Bharuch (Vagra, Hansot), Surat (Olpad) | Gi Tags Hubs: Bhalia Wheat GI (GW-1 Durum) | Soil Climate Notes: Saline poorly drained black soils; conserved monsoon moisture farming; Bhalia wheat earns 25%-50% premium; G. Cot. 23 survives up to 10 dS/m"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r1",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 1",
+    "text": "[Table: Gujarat Commodities] Commodity: Date Palm (Kachchhi Kharek) | Gujarat India Share Pct: 85.0 | India Rank: 1.0 | Output Value: 2.0 | Output Unit: Million Palms (1.7M indigenous) | Yield Or Benchmark: GI Tag Jan 2024; harvested at khalal stage | Reference Period: 2024"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r2",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 2",
+    "text": "[Table: Gujarat Commodities] Commodity: Salt (Non-Crop, Little Rann) | Gujarat India Share Pct: 87.4 | India Rank: 1.0 | Output Unit: Share of India Salt | Yield Or Benchmark: Brine depth fell from 25-60 ft to 80-250 ft | Reference Period: Current"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r3",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 3",
+    "text": "[Table: Gujarat Commodities] Commodity: Castor Seed | Gujarat India Share Pct: 76.25 | India Rank: 1.0 | Output Unit: Share of India Production | Yield Or Benchmark: Kachchh records highest net income/ha | Reference Period: 2024-25"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r4",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 4",
+    "text": "[Table: Gujarat Commodities] Commodity: Tobacco | Gujarat India Share Pct: 45.1 | India Rank: 1.0 | Output Value: 0.469 | Output Unit: Million Tonnes | Yield Or Benchmark: Centered on Charotar Goradu belt | Reference Period: 2024"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r5",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 5",
+    "text": "[Table: Gujarat Commodities] Commodity: Groundnut | Gujarat India Share Pct: 43.72 | India Rank: 1.0 | Output Value: 5.22 | Output Unit: Million Tonnes | Yield Or Benchmark: Saurashtra calcareous black soil belt | Reference Period: 2024-25"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r6",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 6",
+    "text": "[Table: Gujarat Commodities] Commodity: Cotton | Gujarat India Share Pct: 24.08 | India Rank: 2.0 | Output Value: 7.16 | Output Unit: Million Bales (170 kg) | Yield Or Benchmark: ~21.8 lakh ha (vs MH 39.0 lakh ha) -> higher lint yield/ha | Reference Period: 2024-25"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r7",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 7",
+    "text": "[Table: Gujarat Commodities] Commodity: Papaya | Gujarat India Share Pct: 17.5 | India Rank: 2.0 | Output Unit: Share of India Production | Yield Or Benchmark: +77% yield gain under drip irrigation | Reference Period: 2024-25"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r8",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 8",
+    "text": "[Table: Gujarat Commodities] Commodity: Onion | Gujarat India Share Pct: 8.48 | India Rank: 3.0 | Output Unit: Share of India Production | Yield Or Benchmark: Centered on Bhavnagar, Rajkot, Amreli | Reference Period: 2024-25"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r9",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 9",
+    "text": "[Table: Gujarat Commodities] Commodity: Potato | India Rank: 4.0 | Output Value: 4.86 | Output Unit: Million Tonnes | Yield Or Benchmark: #1 in processing share (>25%); Banaskantha 1.87 MT (29.5 t/ha); Sabarkantha 34.13 t/ha (#1 India) | Reference Period: 2024-25"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r10",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 10",
+    "text": "[Table: Gujarat Commodities] Commodity: Fennel (Saunf) | India Rank: 1.0 | Output Value: 0.131 | Output Unit: Million Tonnes (1.31 lakh t) | Yield Or Benchmark: Leads Rajasthan (0.44-0.48 lakh t); Unjha APMC 6.41 lakh quintals (2025-26) | Reference Period: 2024-26"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r11",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 11",
+    "text": "[Table: Gujarat Commodities] Commodity: Cumin (Jeera) | India Rank: 2.0 | Output Value: 0.472 | Output Unit: Million Tonnes (4.72 lakh t) | Yield Or Benchmark: Behind Rajasthan (6.89 lakh t); together 99.7%; Unjha APMC 17.30 lakh q; GI Tag Mar 2026 | Reference Period: 2024-25"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r12",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 12",
+    "text": "[Table: Gujarat Commodities] Commodity: Sugarcane | Output Value: 13.71 | Output Unit: Million Tonnes | Yield Or Benchmark: 1.89 lakh ha; Surat 6.08 MT, Tapi 2.02 MT (72-77 t/ha); Bardoli mill 10,000 TCD | Reference Period: 2024-25"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r13",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 13",
+    "text": "[Table: Gujarat Commodities] Commodity: Rice (Paddy) | Output Value: 2.44 | Output Unit: Million Tonnes | Yield Or Benchmark: Clayey alluvial lowlands in Kheda, Anand, South Gujarat | Reference Period: 2024-25"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r14",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 14",
+    "text": "[Table: Gujarat Commodities] Commodity: Banana | India Rank: 1.0 | Output Value: 66.0 | Output Unit: Tonnes/ha (Productivity #1) | Yield Or Benchmark: Bharuch 71.2 t/ha vs India 35 t/ha & Global 21 t/ha | Reference Period: 2024-25"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r15",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 15",
+    "text": "[Table: Gujarat Commodities] Commodity: Bhalia Durum Wheat | Output Value: 0.175 | Output Unit: Million Tonnes (~1.7-1.8 lakh t) | Yield Or Benchmark: Zero irrigation; GW-1 durum; 25%-50% price premium; GI tagged | Reference Period: Typical"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r16",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 16",
+    "text": "[Table: Gujarat Commodities] Commodity: Milk (Dairy) | Output Value: 19.941 | Output Unit: Million Tonnes (199.41 lakh MT) | Yield Or Benchmark: 746 g/day per capita (vs India 485 g/day); Amul >Rs 1 lakh cr turnover; 75-80% return to farmers | Reference Period: 2025-26"
+  },
+  {
+    "id": "csv::07_gujarat_commodities.csv::r17",
+    "type": "csv",
+    "source": "07_gujarat_commodities.csv",
+    "location": "Row 17",
+    "text": "[Table: Gujarat Commodities] Commodity: Agri & Food Exports | Output Value: 10.03 | Output Unit: USD Billion | Yield Or Benchmark: Up from USD 8.3B (FY22); top markets: China 13.61%, UAE 8.01%, USA 7.17% | Reference Period: FY 2025-26"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r1",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 1",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Soil Organic Carbon | Parameter: Low SOC (<0.5%) | Value: 48.0 | Unit: % of samples | Benchmark Or Note: 2024-25 SHC (8.9M samples); 28% medium (0.5-0.75%)"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r2",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 2",
+    "text": "[Table: Soil Nutrients Npk] Geography: Gujarat | Category: Soil Organic Carbon | Parameter: Low SOC (<0.5%) | Value: 33.0 | Unit: % of samples | Benchmark Or Note: 2024-25 SHC (~one-third low in SOC)"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r3",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 3",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Soil pH | Parameter: Alkaline Soils (pH >7.5) | Value: 41.0 | Unit: % of farmland | Benchmark Or Note: Widespread across Gujarat and NW India"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r4",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 4",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Soil pH | Parameter: Acidic Soils (pH <6.5) | Value: 25.0 | Unit: % of farmland | Benchmark Or Note: Humid, lateritic, and hill regions"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r5",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 5",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Fertilizer Ratio | Parameter: Ideal N:K Ratio (4:2:1) | Value: 4.0 | Unit: Ratio to K=1 | Benchmark Or Note: Agronomic ideal N:P:K = 4:2:1"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r6",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 6",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Fertilizer Ratio | Parameter: Actual N:K Ratio (2022-23) | Value: 11.8 | Unit: Ratio to K=1 | Benchmark Or Note: Full N:P:K = 11.8 : 4.6 : 1"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r7",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 7",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Fertilizer Ratio | Parameter: Actual N:K Ratio (2024-25) | Value: 9.3 | Unit: Ratio to K=1 | Benchmark Or Note: Full N:P:K = 9.3 : 3.5 : 1; subsidy bill Rs 1.64 lakh cr"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r8",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 8",
+    "text": "[Table: Soil Nutrients Npk] Geography: Gujarat | Category: Fertilizer Ratio | Parameter: Actual N:K Ratio (2022-23) | Value: 18.1 | Unit: Ratio to K=1 | Benchmark Or Note: Full N:P:K = 18.1 : 5.3 : 1"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r9",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 9",
+    "text": "[Table: Soil Nutrients Npk] Geography: Gujarat | Category: Fertilizer Ratio | Parameter: Actual N:K Ratio (2024-25) | Value: 14.7 | Unit: Ratio to K=1 | Benchmark Or Note: Full N:P:K = 14.7 : 4.6 : 1 (nearly 4x ideal N:K)"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r10",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 10",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Fertilizer Efficiency | Parameter: Nitrogen Use Efficiency (NUE) | Value: 40.0 | Unit: % (Range 30-50%) | Benchmark Or Note: Urea uptake only 35-40%; 20.7% GW samples exceed nitrate limit"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r11",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 11",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Fertilizer Efficiency | Parameter: Phosphorus Use Efficiency | Value: 17.5 | Unit: % (Range 15-20%) | Benchmark Or Note: High P fixation in acidic/red and calcareous soils"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r12",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 12",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Fertilizer Efficiency | Parameter: Potassium Use Efficiency | Value: 65.0 | Unit: % (Range 60-70%) | Benchmark Or Note: Highest among macronutrients"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r13",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 13",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Fertilizer Efficiency | Parameter: Sulphur Use Efficiency | Value: 9.0 | Unit: % (Range 8-10%) | Benchmark Or Note: Critical for oilseed crops"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r14",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 14",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Fertilizer Efficiency | Parameter: Micronutrient Use Efficiency | Value: 1.5 | Unit: % (Range 1-2%) | Benchmark Or Note: Foliar spray often outperforms soil application"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r15",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 15",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Fertilizer Response | Parameter: Grain per kg Fertilizer (1970s) | Value: 13.0 | Unit: kg grain / kg NPK | Benchmark Or Note: Irrigated tracts historical baseline (1:13)"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r16",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 16",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Fertilizer Response | Parameter: Grain per kg Fertilizer (2015) | Value: 2.7 | Unit: kg grain / kg NPK | Benchmark Or Note: Steep decline due to low SOC & imbalanced NPK (1:2.7)"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r17",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 17",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Nutrient Deficiency | Parameter: Sulphur (Acute + Deficient) | Value: 41.0 | Unit: % of samples | Benchmark Or Note: 58.6% including latent deficiency (AICRP-MSPE 242,827 samples)"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r18",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 18",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Nutrient Deficiency | Parameter: Zinc (Acute + Deficient) | Value: 36.5 | Unit: % of samples | Benchmark Or Note: 51.2% including latent deficiency"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r19",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 19",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Nutrient Deficiency | Parameter: Boron (Acute + Deficient) | Value: 23.2 | Unit: % of samples | Benchmark Or Note: 44.7% including latent deficiency"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r20",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 20",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Nutrient Deficiency | Parameter: Iron (Acute + Deficient) | Value: 12.8 | Unit: % of samples | Benchmark Or Note: 19.2% including latent deficiency"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r21",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 21",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Nutrient Deficiency | Parameter: Manganese (Acute + Deficient) | Value: 7.1 | Unit: % of samples | Benchmark Or Note: 17.4% including latent deficiency"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r22",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 22",
+    "text": "[Table: Soil Nutrients Npk] Geography: India | Category: Nutrient Deficiency | Parameter: Copper (Acute + Deficient) | Value: 4.2 | Unit: % of samples | Benchmark Or Note: 11.4% including latent deficiency"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r23",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 23",
+    "text": "[Table: Soil Nutrients Npk] Geography: Gujarat | Category: Nutrient Deficiency | Parameter: Sulphur (Total incl. Latent) | Value: 79.2 | Unit: % of samples | Benchmark Or Note: 17.4% acute, 45.1% deficient, 16.7% latent; critical for groundnut/mustard"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r24",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 24",
+    "text": "[Table: Soil Nutrients Npk] Geography: Gujarat | Category: Nutrient Deficiency | Parameter: Iron Deficiency | Value: 23.9 | Unit: % of samples | Benchmark Or Note: Nearly 2x India average; calcareous soils lock Fe into unavailable ferric forms"
+  },
+  {
+    "id": "csv::08_soil_nutrients_npk.csv::r25",
+    "type": "csv",
+    "source": "08_soil_nutrients_npk.csv",
+    "location": "Row 25",
+    "text": "[Table: Soil Nutrients Npk] Geography: Gujarat | Category: Nutrient Deficiency | Parameter: Combined S + Zn Deficiency | Value: 50.0 | Unit: % (>50% of samples) | Benchmark Or Note: 9 districts also show >20% combined Zn + Fe deficiency"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r1",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 1",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Punjab (Benchmark) | Entity Type: State | Extraction Stage Pct: 156.36 | Status Category: Over-Exploited | Notes: 72.55% of assessment units over-exploited"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r2",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 2",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Rajasthan (Benchmark) | Entity Type: State | Extraction Stage Pct: 147.11 | Status Category: Over-Exploited | Notes: Severe arid over-extraction"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r3",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 3",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Haryana (Benchmark) | Entity Type: State | Extraction Stage Pct: 136.75 | Status Category: Over-Exploited | Notes: Intensive paddy-wheat pumping"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r4",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 4",
+    "text": "[Table: Groundwater Cgwb2025] Entity: India (National) | Entity Type: National | Extraction Stage Pct: 60.63 | Status Category: Safe (Aggregate) | Recharge Bcm: 448.52 | Extractable Bcm: 407.75 | Extraction Bcm: 247.22 | Agri Share Pct: 87.0 | Notes: 73.14% Safe (4,946/6,762 units), 10.80% Over-Exploited (730 units); global agri avg 69%"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r5",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 5",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Gujarat (Statewide) | Entity Type: State | Extraction Stage Pct: 55.95 | Status Category: Safe (Aggregate) | Recharge Bcm: 27.58 | Extractable Bcm: 25.61 | Extraction Bcm: 14.33 | Agri Share Pct: 92.5 | Notes: Up from 54.21% (13.86 BCM) in 2024; 252 units: 181 Safe, 31 Semi-Crit, 3 Crit, 25 OE, 12 Saline"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r6",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 6",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Banaskantha | Entity Type: Gujarat District | Extraction Stage Pct: 121.47 | Status Category: Over-Exploited | Notes: 8 of 14 units OE (incl. Deesa, Palanpur, Tharad, Dantiwada); #1 in micro-irrigation (4.77 lakh ha)"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r7",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 7",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Patan | Entity Type: Gujarat District | Extraction Stage Pct: 118.57 | Status Category: Over-Exploited | Notes: Worsened from 101% in 2017"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r8",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 8",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Gandhinagar | Entity Type: Gujarat District | Extraction Stage Pct: 111.28 | Status Category: Over-Exploited | Notes: Deep alluvial North Gujarat aquifer stress"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r9",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 9",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Mahesana | Entity Type: Gujarat District | Extraction Stage Pct: 108.74 | Status Category: Over-Exploited | Notes: Deep alluvial North Gujarat aquifer stress"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r10",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 10",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Ahmedabad (Urban Unit) | Entity Type: Gujarat Unit | Extraction Stage Pct: 93.76 | Status Category: Critical | Notes: Critical urban-periurban pumping stress"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r11",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 11",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Sabarkantha | Entity Type: Gujarat District | Extraction Stage Pct: 75.0 | Status Category: Semi-Critical | Notes: Expanding semi-critical stress; #1 potato yield district"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r12",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 12",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Ahmedabad (District) | Entity Type: Gujarat District | Extraction Stage Pct: 72.74 | Status Category: Semi-Critical | Notes: Semi-critical district aggregate"
+  },
+  {
+    "id": "csv::09_groundwater_cgwb2025.csv::r13",
+    "type": "csv",
+    "source": "09_groundwater_cgwb2025.csv",
+    "location": "Row 13",
+    "text": "[Table: Groundwater Cgwb2025] Entity: Devbhumi Dwarka | Entity Type: Gujarat District | Extraction Stage Pct: 70.0 | Status Category: Semi-Critical | Notes: Coastal Saurashtra hard-rock semi-critical stress"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r1",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 1",
+    "text": "[Table: Water Interventions] Intervention Type: Micro-Irrigation Yield Gain | Crop Or Program: Cotton (Drip vs Flood) | Metric Min: 114.0 | Metric Max: 114.0 | Unit: % yield increase | Details: GGRC / CEEW 2025 / NABARD 2024 evaluations"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r2",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 2",
+    "text": "[Table: Water Interventions] Intervention Type: Micro-Irrigation Yield Gain | Crop Or Program: Pomegranate | Metric Min: 97.0 | Metric Max: 97.0 | Unit: % yield increase | Details: Arid/semi-arid horticultural drip response"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r3",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 3",
+    "text": "[Table: Water Interventions] Intervention Type: Micro-Irrigation Yield Gain | Crop Or Program: Papaya | Metric Min: 77.0 | Metric Max: 77.0 | Unit: % yield increase | Details: High sensitivity to uniform root-zone moisture"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r4",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 4",
+    "text": "[Table: Water Interventions] Intervention Type: Micro-Irrigation Yield Gain | Crop Or Program: Vegetables | Metric Min: 44.0 | Metric Max: 63.0 | Unit: % yield increase | Details: Range across major vegetable crops"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r5",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 5",
+    "text": "[Table: Water Interventions] Intervention Type: Micro-Irrigation Yield Gain | Crop Or Program: Banana | Metric Min: 4.0 | Metric Max: 52.0 | Unit: % yield increase | Details: Supports Gujarat's #1 banana yield (~66 t/ha)"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r6",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 6",
+    "text": "[Table: Water Interventions] Intervention Type: Micro-Irrigation Yield Gain | Crop Or Program: Grapes | Metric Min: 16.0 | Metric Max: 23.0 | Unit: % yield increase | Details: Precision fertigation benefit"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r7",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 7",
+    "text": "[Table: Water Interventions] Intervention Type: Micro-Irrigation Efficiency | Crop Or Program: Water Savings (GGRC) | Metric Min: 70.0 | Metric Max: 80.0 | Unit: % water saved | Details: 24.34 lakh ha covered across 15.76 lakh farmers (May 2005-Mar 2025); #3 in India"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r8",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 8",
+    "text": "[Table: Water Interventions] Intervention Type: Micro-Irrigation Efficiency | Crop Or Program: Electricity Savings | Metric Min: 25.0 | Metric Max: 77.0 | Unit: % power saved | Details: Rs 42,242-45,838/season (5 hp pump); Rs 63,363-68,757/season (7.5 hp pump)"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r9",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 9",
+    "text": "[Table: Water Interventions] Intervention Type: Micro-Irrigation Coverage | Crop Or Program: Gujarat Total GGRC Coverage | Metric Min: 24.34 | Metric Max: 24.34 | Unit: Lakh Hectares | Details: Rs 8,864.25 cr total subsidy; Banaskantha #1 (4.77 lakh ha); Potato MI 2.11 lakh ha"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r10",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 10",
+    "text": "[Table: Water Interventions] Intervention Type: Macro Irrigation | Crop Or Program: Sardar Sarovar Project (SSP) | Metric Min: 17.92 | Metric Max: 32.48 | Unit: Lakh Hectares | Details: 458 km main canal; 17.92 lakh ha original GJ design; 32.48 lakh ha linked reported; ~5,700 km sub-minors pending"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r11",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 11",
+    "text": "[Table: Water Interventions] Intervention Type: Macro Irrigation | Crop Or Program: SAUNI Yojana | Metric Min: 115.0 | Metric Max: 115.0 | Unit: Saurashtra Dams | Details: 1,125 km underground pipeline conveying ~3 MAF (3.7 km3) floodwaters; high pumping electricity cost"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r12",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 12",
+    "text": "[Table: Water Interventions] Intervention Type: Decentralized Recharge | Crop Or Program: Sujalam Sufalam Jal Abhiyan (SSJA) | Metric Min: 0.391 | Metric Max: 0.391 | Unit: BCM Storage Added | Details: 1,38,039 lakh cu ft over 8 yrs through 2026 (state figures, unaudited); 30,205 check dams desilted, 41,992 ponds deepened"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r13",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 13",
+    "text": "[Table: Water Interventions] Intervention Type: Salinity Defense | Crop Or Program: SIPC Rajkot Coastal Works | Metric Min: 326.33 | Metric Max: 326.33 | Unit: Million Cubic Metres | Details: 14 tidal regulators, 32 bandharas, 678 check dams; 87,997 ha benefited, >44,000 ha reclaimed"
+  },
+  {
+    "id": "csv::10_water_interventions.csv::r14",
+    "type": "csv",
+    "source": "10_water_interventions.csv",
+    "location": "Row 14",
+    "text": "[Table: Water Interventions] Intervention Type: Village Aquifer Tech | Crop Or Program: Bhungroo Rainwater Injection | Metric Min: 40.0 | Metric Max: 40.0 | Unit: Million Litres / Unit | Details: Women-owned; 18,000+ marginal farmers; annual family income USD 210 -> USD 700 (3-yr breakeven)"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r1",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 1",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Land Structure | Geography: India | Feature: Average Operational Holding Size (2021-22) | Value: 0.96 | Unit: Hectares | Comparison Or Context: First time <1 ha; down from 1.08 ha (2015-16) and 2.28 ha (1970-71)"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r2",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 2",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Land Structure | Geography: Gujarat | Feature: Average Operational Holding Size (2015-16) | Value: 1.88 | Unit: Hectares | Comparison Or Context: Nearly 2x India average; 98.3% operated land net-sown (#1 utilization share)"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r3",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 3",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Land Structure | Geography: India | Feature: Total Operational Holdings (2021-22) | Value: 168.11 | Unit: Million Holdings | Comparison Or Context: +14.78% vs 146.45M (2015-16); operated area 161.99 Mha"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r4",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 4",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Land Structure | Geography: India | Feature: Small & Marginal Holdings (<2 ha) | Value: 88.44 | Unit: % of holdings | Comparison Or Context: Marginal (<1 ha) alone = 71.54% of holdings operating 25.82% of net sown area"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r5",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 5",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Land Structure | Geography: India | Feature: Women Share of Operational Holdings | Value: 19.5 | Unit: % of holdings | Comparison Or Context: Up from 13.96% in 2015-16 (11th Agriculture Census)"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r6",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 6",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Cropping & Irrigation | Geography: India | Feature: Cropping Intensity (2021-22) | Value: 146.0 | Unit: % | Comparison Or Context: Up from 137% in 2015-16; gross cropped area 211.39 Mha"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r7",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 7",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Cropping & Irrigation | Geography: India | Feature: Irrigated Share of Operated Area (2021-22) | Value: 62.76 | Unit: % | Comparison Or Context: Up from 48.73% (2015-16); Marginal farms 68.05% vs Large farms 50.05%"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r8",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 8",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Cropping & Irrigation | Geography: Gujarat | Feature: Gross Irrigated Area Share (2022-23P) | Value: 70.2 | Unit: % of cropped area | Comparison Or Context: Up from roughly one-third two decades earlier"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r9",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 9",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Mechanization | Geography: India | Feature: Farm Power Availability (2024-25) | Value: 3.49 | Unit: kW/ha (Range 3.05-3.93) | Comparison Or Context: 47-55% mechanization (vs China 57%, Brazil 75%); 27,554 Custom Hiring Centres"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r10",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 10",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Mechanization | Geography: Gujarat (Ahmedabad) | Feature: District Farm Power Availability (2023) | Value: 3.23 | Unit: kW/ha | Comparison Or Context: IIM Ahmedabad 2023 study"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r11",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 11",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Climate Extremes | Geography: Gujarat | Feature: Cyclone Biparjoy Crop Losses (June 2023) | Value: 1212.5 | Unit: Rs Crore | Comparison Or Context: Damaged 1.33 lakh ha of crops & orchards (esp. Kachchh dates & mangoes)"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r12",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 12",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Genetics & Agronomy | Geography: India | Feature: Cotton HDPS Yield Gain | Value: 40.0 | Unit: % yield increase | Comparison Or Context: Closer spacing +32%; Mission for Cotton Productivity target 498 lakh bales by 2031"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r13",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 13",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Genetics & Agronomy | Geography: Gujarat (Saline) | Feature: G. Cot. 23 Salt-Tolerant Cotton Yield | Value: 1.76 | Unit: Tonnes/ha (1.7-1.82) | Comparison Or Context: At EC 9.4-10.2 dS/m; Rs 45,000-50,000/ha net income; BCR 1.8-2.0"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r14",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 14",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Genetics & Agronomy | Geography: Gujarat (Saline) | Feature: KRL 210 / KRL 19 Salt-Tolerant Wheat Yield | Value: 3.78 | Unit: Tonnes/ha (3.60-3.95) | Comparison Or Context: At EC 5.9-7.2 dS/m where traditional varieties drop <2.5 t/ha"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r15",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 15",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Market Volatility | Geography: Gujarat (Unjha) | Feature: Unjha APMC Cumin Avg Price Drop | Value: 15170.0 | Unit: Rs/Quintal (2025-26) | Comparison Or Context: Down from ~Rs 25,360/q (2023-24) as China imports fell 38,721 t -> 9,271 t; APMC turnover Rs 5,831 cr"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r16",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 16",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Market & Credit | Geography: India | Feature: Institutional Agricultural Credit | Value: 28.67 | Unit: Rs Lakh Crore | Comparison Or Context: 7.72 cr operative KCCs; e-NAM 1,656 mandis / 1.80 cr farmers / 4,724 FPOs; PM-KISAN Rs 4.27 lakh cr"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r17",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 17",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Risk Buffer | Geography: Gujarat | Feature: Mukhyamantri Kisan Sahay Compensation | Value: 25000.0 | Unit: Rs/ha (max >60% loss) | Comparison Or Context: Rs 20,000/ha for 33-60% loss; capped at 4 ha"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r18",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 18",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Natural Farming | Geography: Gujarat | Feature: State Outreach Adopting Farmers (Jun 2025) | Value: 9.7 | Unit: Lakh Farmers (>9.7L) | Comparison Or Context: Central NMNF portal tracks 30,487 registered (FY 2026-27); cow subsidy Rs 900/mo; Dang 100% natural"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r19",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 19",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Natural Farming | Geography: South India Trial | Feature: ZBNF Hybrid Corn Yield vs Chemical | Value: 18.9 | Unit: % of chemical yield | Comparison Or Context: Highlights severe transition yield dip on high-demand hybrids without external manure"
+  },
+  {
+    "id": "csv::11_structural_agri_drivers.csv::r20",
+    "type": "csv",
+    "source": "11_structural_agri_drivers.csv",
+    "location": "Row 20",
+    "text": "[Table: Structural Agri Drivers] Driver Domain: Organic Biomass | Geography: India | Feature: Crop Residues & Animal Waste Available | Value: 762.8 | Unit: Million Tonnes (Residues) | Comparison Or Context: Plus 667.7 MT animal waste available for INM / SOC rebuilding"
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r1",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 1",
+    "text": "[Table: Agri Documentaries] Title: My Name is Salt | Scope: Gujarat | Geographic Focus: Little Rann of Kutch, Gujarat | Director Producer: Farida Pacha | Release Year: 2013.0 | Format: Feature Documentary | Runtime Min: 92.0 | Awards Recognition: 34 intl awards incl. IDFA First Appearance (2013), MIFF Best Feature (2016) | Core Themes: Extreme saline desert, Agariya salt farming, monsoon hydrology, climate vulnerability | Abstract Summary: Observational film following an Agariya family across an 8-month salt-harvesting season on the saline Little Rann flats, exposing groundwater brine deepening (80-250 ft) and lack of disaster relief."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r2",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 2",
+    "text": "[Table: Agri Documentaries] Title: How Maldharis Find Freshwater Using Ancient Knowledge in Arid Banni | Scope: Gujarat | Geographic Focus: Banni Grasslands, Kachchh, Gujarat | Director Producer: Marhaba Hilali (Mongabay-India & ALT EFF) | Release Year: 2026.0 | Format: Short Documentary | Awards Recognition: Mongabay-India & ALT EFF Video Reporting | Core Themes: Indigenous virda freshwater wells, salinity, pastoral resilience, Prosopis juliflora | Abstract Summary: Follows Maldhari pastoralists sustaining cattle in 50 deg C heat using virdas—shallow wells tapping freshwater floating above saline aquifers—now threatened by erratic rain and invasive gando baval."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r3",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 3",
+    "text": "[Table: Agri Documentaries] Title: Superfactories: Banas Dairy | Scope: Gujarat | Geographic Focus: Palanpur, Banaskantha, Gujarat | Director Producer: National Geographic India | Release Year: 2018.0 | Format: TV Documentary | Runtime Min: 41.0 | Awards Recognition: National Geographic Series | Core Themes: Arid-zone dairy cooperative, Amul supply chain, rural income stabilization | Abstract Summary: Inside Asia's largest cooperative dairy plant connecting 1,200 village societies and collecting 50-65 lakh litres/day, illustrating how dairy buffers arid-district farmers."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r4",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 4",
+    "text": "[Table: Agri Documentaries] Title: Codex and India's White Revolution | Scope: Gujarat & India | Geographic Focus: Anand, Gujarat | Director Producer: UN Food and Agriculture Organization (FAO) | Release Year: 2023.0 | Format: Short Documentary | Awards Recognition: UN FAO Production | Core Themes: Operation Flood, Anand Pattern cooperatives, food safety standards | Abstract Summary: Chronicles how Verghese Kurien, Tribhuvandas Patel, and H. M. Dalaya built India's milk revolution from Anand using Codex Alimentarius standards (companion classic: 1976 film Manthan)."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r5",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 5",
+    "text": "[Table: Agri Documentaries] Title: Drowned Out | Scope: Gujarat / Narmada Valley | Geographic Focus: Narmada Valley (MP, MH, Gujarat) | Director Producer: Franny Armstrong | Release Year: 2002.0 | Format: Feature Documentary | Runtime Min: 75.0 | Awards Recognition: BIFA Best Documentary Nominee | Core Themes: Sardar Sarovar Dam, tribal displacement, mega-irrigation trade-offs | Abstract Summary: Follows tribal village Jalsindhi over 3 years as residents resist submergence from the Sardar Sarovar Dam, examining who captures mega-irrigation benefits."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r6",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 6",
+    "text": "[Table: Agri Documentaries] Title: A Narmada Diary | Scope: Gujarat / Narmada Valley | Geographic Focus: Narmada Valley (MP, MH, Gujarat) | Director Producer: Anand Patwardhan & Simantini Dhuru | Release Year: 1995.0 | Format: Feature Documentary | Runtime Min: 57.0 | Awards Recognition: Landmark Indian Documentary | Core Themes: Narmada Bachao Andolan, resettlement, dam vs drought debate | Abstract Summary: Documents the 1990-93 mobilization against the Sardar Sarovar Dam and the debate over displacing ~200,000 rural/tribal residents for downstream irrigation."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r7",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 7",
+    "text": "[Table: Agri Documentaries] Title: Bhungroo: Women for Results | Scope: Gujarat | Geographic Focus: North Gujarat & Waterlogged/Saline Pockets | Director Producer: UNFCCC Momentum for Change / Naireeta Services | Format: Short Documentary | Awards Recognition: UNFCCC Momentum for Change | Core Themes: Women-owned rainwater injection wells, desalination, smallholder adaptation | Abstract Summary: Profiles 5-woman farmer collectives managing underground stormwater injection wells (up to 40M litres) that dilute saline groundwater and unlock dry-season farming."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r8",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 8",
+    "text": "[Table: Agri Documentaries] Title: Gujarat Water Crisis: Hope & Truth | Scope: Gujarat | Geographic Focus: Saurashtra & Gujarat | Director Producer: Girganga Parivar Trust | Release Year: 2026.0 | Format: Short Documentary | Awards Recognition: Grassroots Initiative Film | Core Themes: Groundwater depletion, 2,000-ft borewells, check-dam recharge | Abstract Summary: Traces Gujarat's falling water tables from 50-100 ft historically to 2,000-ft borewells today and highlights community-led check-dam restoration."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r9",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 9",
+    "text": "[Table: Agri Documentaries] Title: Nero's Guests: The Age of Inequality | Scope: Pan-India | Geographic Focus: Rural India (esp. Maharashtra) | Director Producer: Deepa Bhatia | Release Year: 2009.0 | Format: Feature Documentary | Runtime Min: 56.0 | Awards Recognition: IDFA Premiere, 2 MIFF Awards (incl. FIPRESCI), John Abraham Award | Core Themes: Agrarian debt, farmer suicides, rural-urban inequality | Abstract Summary: Follows journalist P. Sainath across distressed dryland cotton villages, examining structural causes behind 200,000+ farmer suicides and urban media indifference."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r10",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 10",
+    "text": "[Table: Agri Documentaries] Title: Bitter Seeds | Scope: Pan-India | Geographic Focus: Vidarbha, Maharashtra | Director Producer: Micha X. Peled | Release Year: 2011.0 | Format: Feature Documentary | Runtime Min: 88.0 | Awards Recognition: 18 Intl Awards incl. IDFA Green Screen & Oxfam Global Justice | Core Themes: Rainfed Bt cotton economics, seed/chemical debt, global textile supply chain | Abstract Summary: Concludes the Globalization Trilogy by tracing rainfed cotton farmers' input-credit trap and pest risks in Vidarbha alongside an aspiring young village journalist."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r11",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 11",
+    "text": "[Table: Agri Documentaries] Title: The Seedkeepers | Scope: Pan-India | Geographic Focus: Semi-arid Andhra Pradesh | Director Producer: Farida Pacha (PSBT / Doordarshan) | Release Year: 2005.0 | Format: Short Documentary | Runtime Min: 30.0 | Awards Recognition: 2006 Indian National Film Award | Core Themes: Community seed banks, indigenous millets/pulses, Dalit women farmers | Abstract Summary: Documents Dalit women farmers establishing biodiversity seed banks and chemical-free dryland farming to secure food sovereignty and social empowerment."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r12",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 12",
+    "text": "[Table: Agri Documentaries] Title: Farming the Revolution (Inquilab Di Kheti) | Scope: Pan-India | Geographic Focus: Punjab, Haryana, Delhi Borders | Director Producer: Nishtha Jain & Akash Basumatari | Release Year: 2024.0 | Format: Feature Documentary | Runtime Min: 105.0 | Awards Recognition: Best International Feature Documentary, Hot Docs 2024 | Core Themes: 2020-21 farmers' protest, MSP security, agricultural marketing laws | Abstract Summary: Intimate ground-level chronicle across two harvest cycles of the year-long farmers' encampment on Delhi's borders until the repeal of three federal farm laws."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r13",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 13",
+    "text": "[Table: Agri Documentaries] Title: The Seeds of Vandana Shiva | Scope: Pan-India | Geographic Focus: Uttarakhand & Pan-India | Director Producer: Camilla & James Becket | Release Year: 2021.0 | Format: Feature Documentary | Runtime Min: 82.0 | Awards Recognition: International Festival Circuit | Core Themes: Seed sovereignty, ecofeminism, anti-GMO advocacy | Abstract Summary: Biographical portrait of Dr. Vandana Shiva from the Chipko movement to global seed-saving activism (advocacy-centered; best paired with empirical ICAR studies)."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r14",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 14",
+    "text": "[Table: Agri Documentaries] Title: Mitti: Back to Roots | Scope: Pan-India | Geographic Focus: AP, Telangana, Maharashtra, Punjab | Director Producer: Anshul Sinha | Release Year: 2018.0 | Format: Research Docudrama | Runtime Min: 105.0 | Awards Recognition: Crowd-funded across 250 villages | Core Themes: 27 causes of farmer distress, multi-cropping, organic village transitions | Abstract Summary: Mentored by CSA's Dr. G. V. Ramanjaneyulu, investigates systemic causes of agrarian crisis and showcases organic multi-crop models like Telangana's Enabavi village."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r15",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 15",
+    "text": "[Table: Agri Documentaries] Title: Warabandi / Revolution Indian Agriculture / M. S. Swaminathan | Scope: Pan-India | Geographic Focus: Pan-India | Director Producer: Films Division of India | Release Year: 1979.0 | Format: Archival Documentaries | Awards Recognition: Films Division Archives (1979, 1989, 2017) | Core Themes: Rotational canal irrigation, Green Revolution history | Abstract Summary: Archival collection detailing rotational canal water scheduling (Warabandi, 1979), agricultural transformation (1989), and M. S. Swaminathan's Green Revolution legacy (2017)."
+  },
+  {
+    "id": "csv::12_agri_documentaries.csv::r16",
+    "type": "csv",
+    "source": "12_agri_documentaries.csv",
+    "location": "Row 16",
+    "text": "[Table: Agri Documentaries] Title: Satyamev Jayate Water Cup Documentaries | Scope: Neighboring Parallel | Geographic Focus: Maharashtra | Director Producer: Paani Foundation | Release Year: 2018.0 | Format: Documentary Series | Awards Recognition: Paani Foundation Impact Series | Core Themes: Village watershed engineering, contour trenches, community shramdaan | Abstract Summary: Depicts village-led watershed works (7,006 km contour trenches, 14,960 km bunding, >550B litres reported storage), paralleling Saurashtra's check-dam movement."
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p1::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 1",
+    "text": " Soils, Crop Geography, Key Agricultural Drivers, and Essential Documentaries of India and Gujarat India's agriculture operates across one of the most diverse soil and climatic mosaics on Earth, producing an estimated 378.54 million tonnes (MT) of foodgrains and 386.92 MT of horticultural crops in 2025–26 (Ministry of Agriculture estimates released in November 2026)1. Within this national landscape, Gujarat stands out as an arid-to-semi-arid commercial powerhouse: even though roughly 60.5% of its landmass falls under arid (24.9%) and semi-arid (35.6%) zones and the state holds nearly one-third of all salt-affected soils in India3, Gujarat leads the country in groundnut (43.72% in 2024–25), castor seed (76.25%), tobacco (45.1% in 2024 per Agri Exchange data), fennel, date palm cultivation (>85%), and processed potatoes (#1 in processing share, #4 in total volume)6. It also ranks second nationally in cotton (24.08% in 2024–25) and anchors Asia's largest cooperative dairy"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p1::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 1",
+    "text": " %), and processed potatoes (#1 in processing share, #4 in total volume)6. It also ranks second nationally in cotton (24.08% in 2024–25) and anchors Asia's largest cooperative dairy network—Amul/GCMMF, whose brand turnover crossed ₹1 lakh crore in FY 2025–269. What actually determines farm productivity and household income in India and Gujarat goes far beyond soil type alone. Modern farming outcomes depend on six interacting drivers: soil organic carbon and micronutrient chemistry (especially nitrogen-skewed fertilizer ratios and widespread sulphur, zinc, and iron shortages), groundwater sustainability versus micro-irrigation efficiency, monsoon variability and extreme weather, operational landholding size and mechanization, pest- and salt-tolerant crop genetics, and market institutions such as cooperatives, contract processors, and specialized commodity hubs like Unjha APMC11. Alongside a comprehensive breakdown of India's and Gujarat's soils, crop belts, and farm determinants, this"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p1::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 1",
+    "text": " , contract processors, and specialized commodity hubs like Unjha APMC11. Alongside a comprehensive breakdown of India's and Gujarat's soils, crop belts, and farm determinants, this report closes with curated abstracts of landmark documentaries exploring agriculture, water, salinity, and rural life across Gujarat and India. 1. Soil Foundations of India and Gujarat 1.1 India's Major Soil Groups and USDA Pedological Architecture Indian soil science maps the nation's land through two complementary systems maintained by the Indian Council of Agricultural Research (ICAR) and its nodal agency, the National Bureau of Soil Survey and Land Use Planning (ICAR-NBSS&LUP): the traditional eight genetic soil groups widely used in agronomy, and the international USDA Soil Taxonomy (mapped nationally at 1:1 million scale and for individual states at 1:250,000 scale)17. While Indian agriculture is popularly associated with fertile river alluvium and Deccan lava clay, comparing India's overall USDA"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p1::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 1",
+    "text": " e and for individual states at 1:250,000 scale)17. While Indian agriculture is popularly associated with fertile river alluvium and Deccan lava clay, comparing India's overall USDA soil orders against Gujarat's exact pedological makeup explains why Gujarat farming demands fundamentally different water, drainage, and salinity strategies than the Indo-Gangetic Plains."
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p2::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 2",
+    "text": " Two pedological realities stand out from the USDA taxonomy mapping. First, Inceptisols (39.74%) and Entisols (28.08%) together account for more than two-thirds of India's total geographical area21. Because these are young to moderately developed soils continually reshaped by river deposition, wind erosion, or semi-arid weathering, they rarely accumulate thick, stable organic topsoil horizons; as a result, even India's most productive alluvial and black soils depend on regular nutrient replenishment under intensive multi-cropping21. Second, despite India's tropical climate and weathered lateritic belts along the Western Ghats and eastern hills, ICAR-NBSS&LUP surveys report no true Oxisols anywhere in India—India's laterites map instead onto Alfisols, Ultisols, and Inceptisols22. Across all soil orders combined, land degradation remains an overarching national constraint: an ICAR–NRSC consortium harmonized India's degraded land footprint at 120 million hectares, while ISRO's Space"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p2::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 2",
+    "text": " , land degradation remains an overarching national constraint: an ICAR–NRSC consortium harmonized India's degraded land footprint at 120 million hectares, while ISRO's Space"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p3::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 3",
+    "text": " Applications Centre estimates that roughly 30% of India's geographical area experiences some form of land degradation17. In Gujarat, the divergence from India's baseline is pronounced. Inceptisols occupy 51.70% (10.14 million ha) of the state's 19.60 million ha landmass—covering much of Central Gujarat's alluvial belt and medium-depth peninsular soils—while Aridisols cover 10.34% (more than double India's 4.28% share) and non-agricultural \"Others\" account for 14.96% (more than five times the national average, reflecting salt waste in the Great and Little Rann of Kachchh, mangrove swamps, water bodies, and rock outcrops)20. True deep-cracking Vertisols occupy 9.58% (1.88 million ha), concentrated in South Gujarat and parts of Central Gujarat and Saurashtra, whereas weathered red Alfisols cover just 0.52%20. Most consequentially, Gujarat carries India's heaviest salinity burden: ICAR-CSSRI (Bharuch) estimates that 2.22 million ha of India's 6.73 million ha of salt-affected land (33.0%)"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p3::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 3",
+    "text": " Most consequentially, Gujarat carries India's heaviest salinity burden: ICAR-CSSRI (Bharuch) estimates that 2.22 million ha of India's 6.73 million ha of salt-affected land (33.0%) lies inside Gujarat—closely aligned with an ICAR-JISCAR figure of 2.105 million ha out of 6.74 million ha (31.2%)3. Across India as a whole, agronomists use ICAR's eight-group genetic classification to match parent rock, clay mineralogy, and moisture behavior with crop choices. Because area share percentages vary slightly between older textbook surveys and newer NBSS&LUP satellite compilations, representative ranges are shown below22. ICAR Soil Group Approx. Area Share (India) Dominan t USDA Order & Clay Mineral Nutrient & Chemica l Profile Key Indian Regions Primary Crops Core Agrono mic Constrai nt Alluvial Soil ~40%–45 .6% (largest)18 Entisols, Inceptisol s, Alfisols; Illite clay22 Rich in potash & lime; poor in N, P, humus. Split into Khadar (fertile new floodplai n) & Bhangar (older terrace with"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p3::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 3",
+    "text": " 6% (largest)18 Entisols, Inceptisol s, Alfisols; Illite clay22 Rich in potash & lime; poor in N, P, humus. Split into Khadar (fertile new floodplai n) & Bhangar (older terrace with kankar nodules)1 Indo-Gan getic Plains (Punjab, Haryana, UP, Bihar, WB, Assam), coastal deltas, Central Gujarat18 Wheat, rice, sugarcan e, potato, jute, tobacco, pulses18 Waterlog ging & secondar y salinity in canal comman ds; topsoil loss to brick kilns23"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p4::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 4",
+    "text": " 8 Red & Yellow Soil ~18.5% (2nd largest; 10.6%–28 % across surveys)2 2 Alfisols, Ultisols, Inceptisol s; Kaolinite clay22 Coarse, porous texture (high sand fraction); slightly acidic to neutral (pH 6–7); low CEC (5–15 cmol(+)/k g); rich in Fe & Mn; poor in N, P, humus. Red from anhydrou s iron oxide, yellow when hydrated2 3 Eastern & Southern Peninsula r India (TN, Karnatak a, AP, Odisha, Chhattisg arh, Jharkhan d)18 Millets, groundnu t, pulses, oilseeds, rice (irrigated) , tobacco18 High phosphor us fixation (kaolinite + Fe/Al oxides); rapid moisture loss & low nutrient retention2 3 Black Soil (Regur) ~15%–16. 6% (3rd largest)22 Vertisols, Vertic Inceptisol s; Montmo rillonite clay22 Highest CEC (40–60 meq/100 g); alkaline (pH 7.5–8.5); rich in lime, Fe, Mg, alumina; poor in N, P, OM. Deccan Trap basalt plateau: Maharash tra, MP, Gujarat, Telangan a, Karnatak a, AP18 Cotton, soybean, jowar, wheat, groundnu t, sugarcan e, citrus18 Sticky and unworka ble when wet; poor drainage; deep"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p4::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 4",
+    "text": " lateau: Maharash tra, MP, Gujarat, Telangan a, Karnatak a, AP18 Cotton, soybean, jowar, wheat, groundnu t, sugarcan e, citrus18 Sticky and unworka ble when wet; poor drainage; deep shrinkage cracks (\"self-plo ughing\") when dry23"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p5::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 5",
+    "text": " Dark color stems from titanifer ous magnetit e, not high humus22 Forest & Mountai n Soil ~8.67% (~28.56 Mha)22 Inceptisol s, Entisols, Alfisols, Mollisols; Illite clay22 Heteroge neous—l oamy/silt y in valleys, coarse on upper slopes; acidic and humus-ri ch under forest cover; deficient in potash, lime, P18 Himalaya s (J&K, HP, Uttarakha nd), NE Hills, Western & Eastern Ghats (>900 m)18 Apples, walnuts, tea, coffee, spices (cardamo m), saffron, maize18 Severe slope erosion; acidic reaction; shallow depth on steep gradients 23 Arid / Desert Soil ~4.3%–6 % (up to 8% in 2013 mapping) 22 Aridisols, Entisols; <8%–10% clay22 90–95% wind-dep osited sand; alkaline (pH 8.0–8.5); soluble salts & normal phosphat e; extremel Western Rajasthan , North-W est Gujarat (Kachchh , Banaskan tha), southern Punjab, western Bajra, guar, moth bean, barley, castor, cumin, mustard (irrigated) 18 Extreme moisture deficit, high evaporati on, salinity, hard subsurfa ce calcium carbonat e pans22"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p5::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 5",
+    "text": " guar, moth bean, barley, castor, cumin, mustard (irrigated) 18 Extreme moisture deficit, high evaporati on, salinity, hard subsurfa ce calcium carbonat e pans22"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p6::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 6",
+    "text": " y low humus & moisture; subsurfa ce kankar pans18 Haryana22 Laterite Soil ~3.7% (2.5%–7.5 % across surveys)2 2 Ultisols, Alfisols, Inceptisol s; Kaolinite clay22 Acidic (pH 5–6); intense leaching washes away silica & lime, leaving Fe and Al oxides; hardens brick-like on drying (Latin later)23 Western & Eastern Ghats, Kerala, Karnatak a, Odisha, Assam, Meghalay a, pockets of Dang/Val sad18 Cashew, tea, coffee, rubber, tapioca, ragi18 Extreme nutrient leaching, acidity, low organic fertility23 Saline & Alkaline Soil ~1%–2% (~6.73–6. 74 Mha)5 Intrazonal (salt-affe cted phases)22 Locally Usar, Reh, Kallar, or Kharopat. Saline: EC >4 dS/m; Sodic: ESP >15, pH >8.5. High Na, Mg, K salts; poor N & Ca18 Gujarat (Rann, Bhal, coastal Saurashtr a), UP, Punjab, Haryana, Rajasthan , Sundarba ns3 Barren unless reclaimed ; salt-toler ant desi cotton, wheat, dill, Salvador a5 Osmotic stress & sodium toxicity; requires gypsum (sodic), subsurfa ce drainage, or salt-toler ant genetics2 6 Peaty & Marshy"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p6::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 6",
+    "text": " ; salt-toler ant desi cotton, wheat, dill, Salvador a5 Osmotic stress & sodium toxicity; requires gypsum (sodic), subsurfa ce drainage, or salt-toler ant genetics2 6 Peaty & Marshy ~1%–2%2 3 Histosols2 5 Heavy, dark, Kerala (Kuttanad Paddy (after Extreme acidity,"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p7::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 7",
+    "text": " Soil waterlog ged; high organic matter (10%–50 % across zones); strongly acidic (pH ~3.9); poor in potash & phosphat e (Kari soil in Kerala)18 /Alappuz ha), Sundarba ns (WB), coastal Odisha, pockets of Bihar/Utta rakhand23 water recedes), jute, mangrov es18 waterlog ging, seasonal submerg ence23 One crucial scientific detail often misunderstood in field discussions is why black soil performs so uniquely in dryland India. Its charcoal color comes from titaniferous magnetite rather than rich organic humus—black soils are in fact low in nitrogen, phosphorus, and organic carbon18. Its dryland advantage stems from montmorillonite (smectite) clay, which pushes its Cation Exchange Capacity (CEC) to 40–60 meq/100g (far above red soil's 5–15 cmol(+)/kg) and enables deep moisture storage across post-monsoon dry months22. That same shrink-swell clay, however, turns sticky and impermeable when wet, making drainage management essential wherever canal water reaches Vertisols23. 1.2 Gujarat's Local"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p7::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 7",
+    "text": " s22. That same shrink-swell clay, however, turns sticky and impermeable when wet, making drainage management essential wherever canal water reaches Vertisols23. 1.2 Gujarat's Local Soil Taxonomy and Eight Agro-Climatic Zones At the national planning scale, the erstwhile Planning Commission placed India into 15 Agro-Climatic Zones—with Gujarat forming Zone 13 (Gujarat Plains and Hills)—while ICAR-NBSS&LUP mapped 20 Agro-Ecological Regions (60 sub-regions) integrating physiography and Length of Growing Period (LGP)29. Inside Gujarat, geography splits into three sharply contrasted landforms: the Gujarat Mainland (an alluvial and black-soil corridor running roughly 400 km north–south, bordered along its eastern flank by the Aravalli, Vindhya, Satpura, and Sahyadri hills), the basaltic Saurashtra Peninsula (shaped like an inverted saucer surrounded on three sides by the Arabian Sea, Gulf of Kachchh, and Gulf of Khambhat), and the arid Kachchh Peninsula (submerged beneath the sea during"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p7::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 7",
+    "text": " haped like an inverted saucer surrounded on three sides by the Arabian Sea, Gulf of Kachchh, and Gulf of Khambhat), and the arid Kachchh Peninsula (submerged beneath the sea during the Pleistocene era, leaving highly fossiliferous and saline sediments bordered by the Great and Little Rann of Kachchh)33. Moving northwest across those 400 kilometers produces one of the steepest agro-climatic gradients in India. Annual rainfall plunges from more than 1,500 mm (about 63 rainy days) in the humid southeastern hills of Dang and Valsad to 800–1,000 mm across Middle Gujarat, 625–875 mm across North Gujarat, 400–750 mm across the Saurashtra saucer, and just 250–500 mm (only ~18 rainy days) across arid Kachchh and the northwestern desert frontier35. To align research and crop advisories with these micro-environments, Gujarat's agricultural institutions"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p8::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 8",
+    "text": " classify the state into eight official Agro-Climatic Zones36. Farmers and state agronomists further recognize four distinct local soil systems that govern crop choices on the ground: Alluvial Goradu and Bhatha Soils (Central and North Gujarat): Dominant across the central and northern mainland plains, Gujarat's riverine alluvium divides into Bhatha (newer, annually replenished floodplain silt analogous to Khadar) and Goradu (older, very deep, light-brown sandy loam alluvium classified taxonomically as Typic Haplustepts)27. Classic Charotar Goradu soil across Anand, Kheda, and Vadodara consists of roughly 81% sand and 10% clay41. Because it drains cleanly, stays loose and workable even after showers, and resists compaction, Goradu soil is prized for root-sensitive cash crops—tobacco, bananas, potatoes, vegetables, and orchards—though its high sand fraction limits water storage and reduces microbial thermal tolerance compared with heavy black clay (for instance, pea-nodulating"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p8::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 8",
+    "text": " es, vegetables, and orchards—though its high sand fraction limits water storage and reduces microbial thermal tolerance compared with heavy black clay (for instance, pea-nodulating Rhizobium bacteria show a lower thermal death point of 58°C in Goradu soil versus 60°C in Bharuch's black clay)38. Clayey Alluvial Paddy Lowlands (Central and South Gujarat): Low-lying, finer-textured clayey alluvial pockets in Kheda, Anand, Vadodara, Bharuch, Surat, Navsari, and Valsad hold standing water effectively under canal and well irrigation, supporting the bulk of Gujarat's paddy production42. Deep, Medium, and Shallow Black Soils (Regur / Kali): Weathered from Deccan basalt, South Gujarat's plains (Surat, Bharuch, Navsari) feature very deep, moisture-retentive black clays, whereas the Saurashtra peninsula consists mainly of shallow-to-medium black soils that are frequently calcareous (rich in calcium carbonate and neutral to alkaline in reaction)36. Because shallow Saurashtra soils store"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p8::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 8",
+    "text": " sts mainly of shallow-to-medium black soils that are frequently calcareous (rich in calcium carbonate and neutral to alkaline in reaction)36. Because shallow Saurashtra soils store substantially less subsoil water than deep South Gujarat clays, mid-monsoon dry spells hit rainfed Saurashtra farms much faster without supplemental irrigation or check-dam recharge36. Saline-Sodic Bhal and Coastal Kharopat Soils: Ringing the Gulf of Khambhat (including the low-lying Bhal depression across parts of Ahmedabad, Bhavnagar, Surendranagar, Anand, and Bharuch), the Bara tract of Bharuch, coastal Saurashtra, and the Rann fringes of Kachchh, these poorly drained black or sandy soils suffer from high subsurface salinity, tidal ingress, or strong sodicity27. Yet farmers have tailored specialized low-water crops—most famously conserved-moisture Bhalia durum wheat and salt-tolerant desi cotton—specifically to survive these harsh profiles5. Administrative Note: While Gujarat's official Agro-Climatic"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p8::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 8",
+    "text": " ously conserved-moisture Bhalia durum wheat and salt-tolerant desi cotton—specifically to survive these harsh profiles5. Administrative Note: While Gujarat's official Agro-Climatic Zone directories and 2024–25 agricultural datasets report 33 districts, on 2 October 2025 the Government of Gujarat formally carved Vav-Tharad (6,257 sq km, headquarters Tharad, bordering Rajasthan and the Rann of Kachchh) out of Banaskantha as Gujarat's 34th district, leaving Banaskantha at 4,486 sq km (headquarters Palanpur)46. Ecologically, Vav-Tharad aligns closely with the arid Zone V western section of undivided Banaskantha, while Palanpur, Deesa, Dhanera, and Vadgam anchor Zone IV36. Zone (Official Core Districts & Climate & Annual Dominant General Baseline Signature"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p9::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 9",
+    "text": " GoG / RKVY Conventio n) Key Talukas Rainfall Soil Types Fertility (N–P–K) Crops Zone I: South Gujarat (Heavy Rainfall & Hilly) Whole of Dang & Valsad; eastern Navsari; Tapi (Vyara, Songadh, Uchchhal, Valod); Mahuva (Surat)36 Semi-arid to dry sub-humid; ≥1,500 mm (~63 rainy days)35 Deep black with coastal alluvial, lateritic, and shallow hill/forest soils36 N: Poor; P: Medium; K: Medium36 Paddy, cotton, sorghum, ragi/hill millets, vegetables, mango, sapota (chikoo)27 Zone II: South Gujarat Navsari & Gandevi; Surat (Kamrej, Bardoli, Palsana, Mandvi); Nizar (Tapi); Bharuch (Ankleshwa r, Valia, Jhagadia); Narmada36 Semi-arid to dry sub-humid; 1,000–1,50 0 mm36 Very deep black clayey36 N: Poor; P: Medium; K: Medium36 Sugarcane, banana, paddy, cotton, wheat, horticultural crops36 Zone III: Middle Gujarat Panchmahal , Dahod, Chhota Udepur, Mahisagar, Vadodara; parts of Bharuch (Amod, Jambusar); Borsad Semi-arid; 800–1,000 mm36 Deep black, medium black to loamy sand (Goradu)36 N: Low; P:"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p9::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 9",
+    "text": " hmahal , Dahod, Chhota Udepur, Mahisagar, Vadodara; parts of Bharuch (Amod, Jambusar); Borsad Semi-arid; 800–1,000 mm36 Deep black, medium black to loamy sand (Goradu)36 N: Low; P: Medium; K: High36 Cotton, tobacco, maize (tribal belt), pearl millet, paddy, pulses, banana, sugarcane36"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p10::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 10",
+    "text": " (Anand)36 Zone IV: North Gujarat Sabarkanth a, Aravalli, Mehsana, Gandhinag ar, Kheda, Anand (most), Patan (east), Banaskanth a (Deesa, Palanpur, Dhanera, Vadgam, Danta), parts of Ahmedaba d36 Arid to semi-arid; 625–875 mm36 Sandy loam (Goradu) to sandy36 N: Poor; P: Medium; K: Medium36 Potato, castor, cumin, fennel, isabgol, tobacco, mustard, wheat, bajra, vegetables1 1 Zone V: North-Wes t Arid Zone Whole of Kachchh; Vav-Tharad (carved from Banaskanth a); west Patan (Sami, Harij, Radhanpur, Santalpur); north Surendrana gar (Halvad, Dhrangadhr a, Dasada); Maliya (Morbi); Viramgam (Ahmedaba d)36 Arid to semi-arid; 250–500 mm (~18 rainy days; CV >60%)35 Sandy and saline (Aridisols / coastal & Rann fringes)36 N: Low; P: Low36 Date palms (Kachchhi Kharek), castor, cotton, groundnut, cumin, pomegrana te, bajra, guar7"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p11::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 11",
+    "text": " Zone VI: North Saurashtra Jamnagar, Devbhumi Dwarka, Morbi (most), Rajkot (most), Surendrana gar (Wadhwan, Chotila, Muli, Sayla), Botad36 Dry sub-humid / semi-arid; 400–700 mm36 Shallow to medium black36 N: Medium–Hi gh; P: Low; K: Low–Mediu m36 Groundnut, cotton, cumin, sesame, wheat, pulses, pearl millet36 Zone VII: South Saurashtra Junagadh, Gir Somnath, Amreli, Porbandar, southern Bhavnagar (Mahuva, Talaja, Palitana, Sihor), southern Rajkot (Gondal, Jetpur, Dhoraji, Upleta)36 Dry sub-humid; 625–750 mm (645–700 mm typical)36 Shallow to medium black and calcareous 36 N: Medium–Hi gh; P: Low; K: High36 Groundnut, cotton, Gir Kesar mango, onion, garlic, wheat, coriander, sugarcane, coconut36 Zone VIII: Bhal & Coastal Area Gulf of Khambhat rim: Dholka & Dhandhuka (Ahmedaba d), Vallabhipur & Bhavnagar Semi-arid to dry sub-humid; 625–1,000 mm36 Medium black, poorly drained and saline/sodic 36 N: Poor; P: Medium; K: Medium36 Rainfed Bhalia durum wheat, salt-toleran t desi cotton,"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p11::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 11",
+    "text": " Semi-arid to dry sub-humid; 625–1,000 mm36 Medium black, poorly drained and saline/sodic 36 N: Poor; P: Medium; K: Medium36 Rainfed Bhalia durum wheat, salt-toleran t desi cotton, sorghum, dill, pearl millet5"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p12::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 12",
+    "text": " (Bhavnagar) , Limbdi (Surendran agar), Olpad (Surat), Hansot & Vagra (Bharuch), coastal Anand36 (Note: Some academic papers invert the numbering of Zones V and VIII—listing Bhal & Coastal as Zone V and North-West Arid as Zone VIII—though the eight geographic regions remain identical37.) 2. Crop Geography: What Grows Most Where in India and Gujarat 2.1 India's Record Production Landscape and Shifting State Leadership Indian agriculture is experiencing two structural transformations at once. First, horticulture output has surpassed total foodgrain tonnage—climbing to an estimated 386.92 MT in 2025–26 (Third Advance Estimates, up 4.36% from 370.74 MT in 2024–25) even as horticultural area edged down from 301.36 to 297.21 lakh ha, demonstrating steady productivity gains and rapid commercialization1. Second, the 2024–25 Final Estimates published in the Economic Survey 2025–26 overturned several long-standing state leadership rankings—notably in rice, soybean, gram, cotton, and cumin8."
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p12::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 12",
+    "text": " 024–25 Final Estimates published in the Economic Survey 2025–26 overturned several long-standing state leadership rankings—notably in rice, soybean, gram, cotton, and cumin8."
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p14::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 14",
+    "text": " Globally, official November 2026 releases confirm that India ranks #1 worldwide in rice, pulses, jute, millets, spices, milk, coconut (~21.3 billion nuts annually), and bananas (~26% of global output), and #2 globally in wheat, cotton, groundnut, fruits, and vegetables (behind China) as well as sugarcane (behind Brazil)2. Within India's borders, however, crop geography has shifted meaningfully in recent seasons. In staple grains, Uttar Pradesh overtook West Bengal to lead India in rice tonnage in 2024–25 (20.76 MT, 13.82%), followed closely by Telangana (17.45 MT, 11.62%), pushing traditional acreage leader West Bengal to third (16.02 MT, 10.66%)9. Meanwhile, maize surged 26.8% year-on-year in 2025–26 to 55.03 MT—led by Madhya Pradesh, Karnataka, and Bihar—lifting total nutri- and coarse cereals by 15.9% to 74.08 MT2. Across the Deccan black-soil belt, Maharashtra overtook Madhya Pradesh in 2024–25 as India's top producer of both soybean (7.37 MT, 48.27%) and gram/chickpea (2.96 MT,"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p14::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 14",
+    "text": " o 74.08 MT2. Across the Deccan black-soil belt, Maharashtra overtook Madhya Pradesh in 2024–25 as India's top producer of both soybean (7.37 MT, 48.27%) and gram/chickpea (2.96 MT, 26.67%), and edged past Gujarat in cotton (7.37 million bales versus Gujarat's 7.16 million bales, a margin of 0.21 million bales)9. Trade figures from the Cotton Association of India (CAI) highlight why Gujarat remains almost tied in cotton volume despite a much smaller footprint: Gujarat cultivates roughly 21.8 lakh ha compared to Maharashtra's 39.0 lakh ha, compensating through far higher per-hectare lint yields60. Broadly, soil and climate organize India's crops into clear ecological belts. Irrigated alluvial Indo-Gangetic Plains (UP, Punjab, Haryana, Bihar, West Bengal) and eastern coastal deltas (Mahanadi, Godavari, Krishna, Kaveri)—which together hold over 40% of India's Prime Agricultural Land—anchor national wheat, rice, sugarcane, jute, and potato surpluses17. Semi-arid black, red-yellow, and"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p14::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 14",
+    "text": " shna, Kaveri)—which together hold over 40% of India's Prime Agricultural Land—anchor national wheat, rice, sugarcane, jute, and potato surpluses17. Semi-arid black, red-yellow, and arid western tracts (Rajasthan, Madhya Pradesh, Maharashtra, Karnataka, Gujarat) dominate oilseeds, cotton, pulses, and millets (Shri Anna)9, while acidic Himalayan, Northeastern, and Western Ghat hills produce tea (Assam 50.2%), coffee (Karnataka ~70%), rubber, cardamom, pepper, saffron, and temperate orchard fruits23. Crop / Group India Total 2024–25 (Final) India Total 2025–26 (Latest Est.) #1 Producin g State (2024–2 5 Share) #2 Producin g State (2024–2 5 Share) #3 Producin g State (2024–2 5 Share) Dominan t Soil & Agro-Cli mate Total Foodgrai ns 357.73 MT61 378.54 MT (+5.8%)2 Uttar Pradesh (63.85 MT, 17.85%)9 Madhya Pradesh (46.63 MT, 13.04%)9 Punjab (32.78 MT, 9.16%)9 Alluvial plains & irrigated black-soil basins28 Rice 150.18 MT61 155.15 MT (+3.3%)2 Uttar Pradesh (20.76 MT, Telangan a (17.45 MT,"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p14::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 14",
+    "text": " esh (46.63 MT, 13.04%)9 Punjab (32.78 MT, 9.16%)9 Alluvial plains & irrigated black-soil basins28 Rice 150.18 MT61 155.15 MT (+3.3%)2 Uttar Pradesh (20.76 MT, Telangan a (17.45 MT, 11.62%)9 West Bengal (16.02 MT, Clayey-lo am alluvium, deltas;"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p15::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 15",
+    "text": " 13.82%)9 10.66%)9 high water/rain fall32 Wheat 117.95 MT61 122.06 MT (+3.5%)2 Uttar Pradesh (35.65 MT, 30.23%)9 Madhya Pradesh (24.51 MT, 20.78%)9 Punjab (17.99 MT, 15.25%)9 Fertile loamy alluvium & Malwa black soil; cool rabi winter28 Maize 43.41 MT61 55.03 MT (+26.8%)2 Madhya Pradesh (6.64 MT, 15.30%)9 Karnatak a (6.19 MT, 14.26%)9 Bihar (5.47 MT, 12.60%)9 Well-drai ned loams, mixed red-black & alluvial plains29 Nutri / Coarse Cereals 63.92 MT (Millets: 18.59 MT)61 74.08 MT (Millets: 17.21 MT)2 Rajastha n (9.45 MT, 14.78%)9 Karnatak a (8.59 MT, 13.44%)9 Madhya Pradesh (7.78 MT, 12.17%)9 Sandy arid & shallow red/black rainfed soils18 Total Pulses 25.68 MT61 27.24 MT (+6.1%)2 Madhya Pradesh (5.24 MT, 20.40%)9 Maharash tra (5.04 MT, 19.63%)9 Rajasthan (3.93 MT, 15.30%)9 Semi-arid black, red-yello w & residual- moisture soils29 Groundn ut 11.94 MT61 13.17 MT (+10.3%)2 Gujarat (5.22 MT, 43.72%)9 Rajasthan (2.14 MT, 17.89%)9 Madhya Pradesh (1.55 MT, 12.99%)9 Shallow-t o-mediu m calcareou"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p15::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 15",
+    "text": " l- moisture soils29 Groundn ut 11.94 MT61 13.17 MT (+10.3%)2 Gujarat (5.22 MT, 43.72%)9 Rajasthan (2.14 MT, 17.89%)9 Madhya Pradesh (1.55 MT, 12.99%)9 Shallow-t o-mediu m calcareou s black & sandy loam36"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p16::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 16",
+    "text": " Soybean 15.27 MT61 12.64 MT2 Maharas htra (7.37 MT, 48.27%)9 Madhya Pradesh (5.38 MT, 35.27%)9 Rajasthan (1.18 MT, 7.70%)9 Medium- to-deep Deccan black soil (kharif rainfed)28 Rapesee d & Mustard 12.67 MT61 13.77 MT (+8.7%)2 Rajastha n (5.42 MT, 42.79%)9 Uttar Pradesh (2.41 MT, 19.02%)9 Haryana (1.43 MT, 11.32%)9 Semi-arid sandy loam & alluvial plains (rabi)26 Total Oilseeds 42.99 MT61 43.26 MT (+0.6%)2 Rajastha n (9.20 MT, 21.41%)9 Madhya Pradesh (8.25 MT, 19.19%)9 Maharash tra (7.79 MT, 18.13%)9 Semi-arid & arid tracts across West & Central India29 Sugarca ne 454.61 MT61 503.73 MT (+10.8%)2 Uttar Pradesh (220.80 MT, 48.57%)9 Maharash tra (109.97 MT, 24.19%)9 Karnatak a (48.06 MT, 10.57%)9 Deep alluvial & irrigated black soils18 Cotton (170 kg bales) 297.24 lakh bales61 280.06 lakh bales*2 Maharas htra (7.37 M bales, 24.80%)9 Gujarat (7.16 M bales, 24.08%)9 Telangan a (5.79 M bales, 19.47%)9 Black cotton (Regur) soil; 180–200 frost-free days9 Jute & Mesta (180 kg bales) 88.02 lakh"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p16::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 16",
+    "text": " 7.37 M bales, 24.80%)9 Gujarat (7.16 M bales, 24.08%)9 Telangan a (5.79 M bales, 19.47%)9 Black cotton (Regur) soil; 180–200 frost-free days9 Jute & Mesta (180 kg bales) 88.02 lakh bales61 94.28 lakh bales2 West Bengal (7.03 M bales, 79.85%)9 Bihar (0.85 M bales, 9.62%)9 Assam (0.73 M bales, 8.29%)9 Humid deltaic & floodplai n alluvium29"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p17::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 17",
+    "text": " Horticult ure (Total) 370.74 MT1 386.92 MT (+4.4%)1 Top fruit/veg hubs: UP (mango, potato, guava), Maharash tra (banana, onion, grapes), AP (papaya, chilli), WB (vegetabl es)54 Gujarat specialti es: #1 processe d potato, #2 papaya (17.5%), #3 onion (8.48%), top-5 mango & vegetabl es, #1 banana yield10 Spices: 12.35 MT (2025–26 3rd AE); Tea: Assam (50.2%); Coffee: Karnatak a (~70%)1 Diverse micro-cli mates, well-drai ned loams, drip irrigation1 1 *Note: A separate provisional PIB commodity note cited 2025–26 cotton at 290.91 lakh bales prior to the November 26, 2026 Ministry release of 280.06 lakh bales2. 2.2 Regional and District Crop Specialization Inside Gujarat Gujarat's farm sector is unusually commercial and export-linked. More than 40 major crops are grown, over 50% of total land is net cultivable—with 98.3% of operated land actively net-sown in the 2015–16 Agriculture Census, the highest utilization share among major Indian states—and agricultural exports grew from USD 8.3"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p17::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 17",
+    "text": " —with 98.3% of operated land actively net-sown in the 2015–16 Agriculture Census, the highest utilization share among major Indian states—and agricultural exports grew from USD 8.3 billion in FY 2021–22 to USD 10.03 billion in FY 2025–26, led by shipments to China (13.61%), the UAE (8.01%), and the USA (7.17%)4. State agencies align Gujarat's soil zones with 13 export-oriented commodity clusters backed by over 1,000 cold storages, 90,000+ agro and food processing enterprises (2,585 food processing units), and deep-water ports at Mundra, Kandla, and Pipavav10. Region of Gujarat Flagship Crops & Commodities Leading Districts Soil–Climate Fit & Value-Chain Highlights Saurashtra (Zones VI & VII) Groundnut, Cotton, Onion, Garlic, Gir Kesar Mango, Coriander, Sesame, Wheat Rajkot, Junagadh, Jamnagar, Devbhumi Dwarka, Amreli, Bhavnagar, Surendranagar, Gir Somnath, Morbi, Botad50 Shallow-to-medium black and calcareous soils form Gujarat's premier oilseed and fibre belt. Gujarat accounts for"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p17::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 17",
+    "text": " arka, Amreli, Bhavnagar, Surendranagar, Gir Somnath, Morbi, Botad50 Shallow-to-medium black and calcareous soils form Gujarat's premier oilseed and fibre belt. Gujarat accounts for 43.72% of India's"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p18::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 18",
+    "text": " groundnut (5.22 MT in 2024–25) and 8.48% of India's onions (#3 nationally, centered on Bhavnagar, Rajkot, and Amreli)9. Talala-Gir (Junagadh and Gir Somnath) anchors the GI-tagged Gir Kesar Mango50. North Gujarat (Zone IV + east Zone V) Potato (Processing), Castor, Cumin (Jeera), Fennel (Saunf), Isabgol, Mustard, Bajra, Dairy Banaskantha, Vav-Tharad, Sabarkantha, Aravalli, Mehsana, Patan, Gandhinagar10 Deep, loose sandy loam soils paired with drip irrigation and certified seeds make North Gujarat India's #1 processed-potato hub (4.86 MT total in 2024–25 per Gujarat Ag Dept/ICAR-CPRI; >25% processed by HyFun Foods, McCain Foods, and Balaji Wafers). Banaskantha (\"Bataka Nagari\" Deesa) leads output (1.87 MT at 29.5 t/ha), while Sabarkantha achieves 34.13 t/ha—India's highest district potato yield11. Also produces 76.25% of India's castor10 and anchors Unjha APMC (Mehsana),"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p19::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 19",
+    "text": " Asia's largest cumin, fennel, and isabgol market16. Central / Middle Gujarat (Zone III + east Zone IV) Tobacco, Banana, Paddy, Cotton, Maize, Pulses (Tur), Vegetables Anand, Kheda, Vadodara, Bharuch, Panchmahal, Dahod, Chhota Udepur, Mahisagar36 Charotar's fertile Goradu sandy loams helped make Gujarat India's largest tobacco producer (469,000 tonnes, 45.1% national share in 2024 per Agri Exchange data)6. Irrigated tracts in Bharuch, Anand, and Narmada achieve India's highest banana productivity (~66 t/ha statewide; 71.2 t/ha in Bharuch—nearly double India's 35 t/ha and triple the global 21 t/ha)58. Clayey alluvial lowlands in Kheda–Anand anchor Gujarat's 2.44 MT rice crop (2024–25)43, while eastern tribal hills (Dahod, Panchmahal, Aravalli) form the state's maize cluster50. South Gujarat (Zones I & II) Sugarcane, Paddy, Banana, Mango, Chikoo (Sapota), Surat, Navsari, Valsad, Tapi, Bharuch, Narmada, High rainfall (1,000 to >1,500 mm), perennial rivers"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p19::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 19",
+    "text": " cane, Paddy, Banana, Mango, Chikoo (Sapota), Surat, Navsari, Valsad, Tapi, Bharuch, Narmada, High rainfall (1,000 to >1,500 mm), perennial rivers"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p20::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 20",
+    "text": " Fresh Vegetables, Natural-Farmed Millets Dang10 (Tapi, Narmada), and deep black clays support sugarcane (13.71 MT across 1.89 lakh ha in 2024–25; Surat alone 6.08 MT and Tapi 2.02 MT at 72–77 t/ha), crushed by Asia's largest farmer-owned cooperative mill at Bardoli (10,000 TCD) and high-paying Navsari cooperatives—thou gh recent reports note some farmers shifting away from cane48. Navsari anchors GI-tagged Amalsad Chikoo10; forested Dang is India's first 100% natural farming district75. Kachchh & NW Arid (Zone V) Date Palms (Kachchhi Kharek), Castor, Pomegranate, Sesame, Cumin, Kesar Mango, Salt (Non-Crop) Kachchh, Vav-Tharad, Patan (west), Surendranagar (north)10 Extreme heat and arid sandy-saline soils suit date palms: Kachchh hosts ~2 million palms (1.7 million indigenous seedling palms), accounting for >85% of India's date palm cultivation, harvested crisp at the khalal stage and awarded a GI tag in"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p20::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 20",
+    "text": " 5% of India's date palm cultivation, harvested crisp at the khalal stage and awarded a GI tag in"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p21::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 21",
+    "text": " January 20247. Kachchh also records Gujarat's highest per-hectare net income in castor77, while the Little Rann of Kachchh generates 87.4% of India's salt78. Bhal & Coastal Belt (Zone VIII) Bhalia Durum Wheat, Salt-Tolerant Desi Cotton, Sorghum, Dill, Salvadora Ahmedabad (Dholka, Dhandhuka), Bhavnagar (Vallabhipur), Surendranagar (Limbdi), Bharuch (Vagra, Hansot), Surat (Olpad)36 Saline, poorly drained black soils prevent conventional irrigated farming. Farmers instead trap monsoon rainwater in bunded fields and sow GI-tagged Bhalia Wheat (GW-1 durum) in late October without irrigation—producin g ~1.7–1.8 lakh tonnes of high-protein, carotene-rich, sweet semolina wheat that earns a 25%–50% price premium45. Salt-tolerant desi cotton (G. Cot. 23) thrives here up to EC 10 dS/m5. Two regional nuances merit special attention. First, in cumin (jeera), while some state promotional profiles still refer to Gujarat as India's top producer10, official Spices Board data for 2024–25 (Final) and"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p21::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 21",
+    "text": " ecial attention. First, in cumin (jeera), while some state promotional profiles still refer to Gujarat as India's top producer10, official Spices Board data for 2024–25 (Final) and 2025–26 (Advance) confirm that Rajasthan has overtaken Gujarat in raw cumin tonnage (6.89 lakh tonnes versus Gujarat's 4.72 lakh tonnes in 2024–25; together"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p22::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 22",
+    "text": " producing 99.7% of India's crop)8. Gujarat nonetheless controls the pricing and trading nerve center: Unjha APMC (Mehsana, established 1954) handles both states' arrivals (17.30 lakh quintals of cumin, 6.41 lakh quintals of fennel, and 10.60 lakh quintals of isabgol in 2025–26, worth ₹5,831 crore), became the first APMC in India registered as a GI proprietor when Unjha Cumin received its official GI tag on 28 March 2026, and filed a GI application for Unjha Isabgol in July 202616. Gujarat remains India's decisive #1 producer of fennel (1.31 lakh tonnes versus Rajasthan's 0.44–0.48 lakh tonnes across 2024–26)8. Second, crop farming across arid North Gujarat, Saurashtra, and Central Gujarat is tightly buffered by cooperative dairy integration. Gujarat produced 199.41 lakh metric tonnes of milk in 2025–26, raising per-capita milk availability to 746 grams/day (compared to India's 485 g/day national average in 2024–25)57. Spanning 18 district unions—including Asia's largest cooperative"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p22::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 22",
+    "text": " aising per-capita milk availability to 746 grams/day (compared to India's 485 g/day national average in 2024–25)57. Spanning 18 district unions—including Asia's largest cooperative dairy, Banas Dairy in Palanpur, collecting 50–65 lakh litres daily—GCMMF (Amul) procures roughly 31 million litres daily, posted ₹73,450 crore in federation sales (and over ₹1 lakh crore in Amul brand turnover) in FY 2025–26, and returns 75–80 paise of every consumer rupee directly to farmer-members, supplying steady cash flow that cushions crop households during monsoon failures or price slumps12. 3. What Truly Matters in Farming: Critical Factors Driving Agricultural Outcomes Why do two farms sitting on identical alluvial or black soil often produce sharply different yields and net incomes? Across India and Gujarat, farm outcomes depend on six interlocking biological, hydrological, structural, and economic levers—and weakness in any single link caps the returns of all the others. 3.1 The Twin Ecological"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p22::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 22",
+    "text": " mes depend on six interlocking biological, hydrological, structural, and economic levers—and weakness in any single link caps the returns of all the others. 3.1 The Twin Ecological Bottlenecks: Soil Nutrient Mining and Groundwater Extraction Beneath India's record harvests lie two mounting natural-resource deficits: biological and micronutrient exhaustion of topsoil, and severe localized over-pumping of deep aquifers. Both pressures stand out sharply in 2024–25 fertilizer consumption tables and the Central Ground Water Board's (CGWB) 2025 national aquifer assessment."
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p24::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 24",
+    "text": " Healthy soil is a living chemical and microbial system, not an inert substrate for synthetic fertilizers. Under India's Soil Health Card (SHC) scheme—pioneered by Gujarat in 2004–05 and expanded nationwide in 2015—every tested field is benchmarked across 12 parameters: pH, electrical conductivity (EC), soil organic carbon (SOC), nitrogen (N), phosphorus (P), potassium (K), sulphur (S), zinc (Zn), iron (Fe), copper (Cu), manganese (Mn), and boron (B)88. Analysis of 8.9 million SHC samples from 2024–25 reported by ICRIER (2026) shows that 48% of Indian soils are low in SOC (<0.5%) and another 28% sit at medium levels (0.5%–0.75%), leaving three-quarters of farmed land below optimal humus thresholds; in Gujarat, roughly one-third (~33%) of 2024–25 samples tested low in SOC (<0.5%)13. Because high tropical temperatures accelerate microbial carbon oxidation, tropical Indian soils need at least four times more organic matter inputs than temperate soils merely to sustain baseline organic"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p24::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 24",
+    "text": " emperatures accelerate microbial carbon oxidation, tropical Indian soils need at least four times more organic matter inputs than temperate soils merely to sustain baseline organic matter26. Low SOC directly undermines fertilizer return on investment. Without humus to retain ions and sustain soil microbes, crops absorb only 35%–40% of applied urea nitrogen; overall Indian nutrient use efficiencies average just 30%–50% for N, 15%–20% for P, 60%–70% for K, 8%–10% for S, and 1%–2% for micronutrients13. Heavily subsidized urea (part of a ₹1.64 lakh crore national chemical fertilizer subsidy bill in 2024–25) drove India's N:P:K consumption ratio to 9.3 : 3.5 : 1 and Gujarat's to 14.7 : 4.6 : 1 in 2024–25—an improvement over 2022–23 (11.8 : 4.6 : 1 nationally; 18.1 : 5.3 : 1 in Gujarat) under PM-PRANAM, yet still far removed from the agronomic 4 : 2 : 1 benchmark15. Consequently, India's fertilizer-to-grain response ratio in irrigated tracts fell from around 1:13 in the 1970s to just 1:2.7"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p24::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 24",
+    "text": " far removed from the agronomic 4 : 2 : 1 benchmark15. Consequently, India's fertilizer-to-grain response ratio in irrigated tracts fell from around 1:13 in the 1970s to just 1:2.7 in 2015, while unabsorbed nitrogen leached into aquifers—pushing 20.7% of CGWB groundwater samples (2024) above safe nitrate limits—and escaped as nitrous oxide (N₂O), a greenhouse gas with roughly 273 times the warming potential of CO₂13. Equally critical—and often glossed over in older state profiles—are secondary and micronutrient shortages. Although an older ICAR-IISS e-Atlas overview characterized sulphur, zinc, and iron as generally sufficient across Gujarat44, large-scale georeferenced sampling under ICAR's All India Coordinated Research Project on Micro and Secondary Nutrients (AICRP-MSPE; 2,42,827 samples across 615 districts) paints a far starker reality90. Nationally, acute-plus-deficient soils affect 41% for sulphur, 36.5% for zinc, 23.2% for boron, 12.8% for iron, 7.1% for manganese, and 4.2%"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p24::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 24",
+    "text": " stricts) paints a far starker reality90. Nationally, acute-plus-deficient soils affect 41% for sulphur, 36.5% for zinc, 23.2% for boron, 12.8% for iron, 7.1% for manganese, and 4.2% for copper90; once latent-deficient soils are included, total national shortages reach 58.6% for S, 51.2% for Zn, 44.7% for B, 19.2% for Fe, 17.4% for Mn, and 11.4% for Cu94. In Gujarat specifically, 79.2% of sampled soils are deficient in sulphur (17.4% acute, 45.1% deficient, 16.7% latent)—a serious constraint for oilseed crops like groundnut, mustard, and sesame95. Furthermore, ICAR-IISS georeferenced testing (97,464 samples) found iron deficiency in 23.9% of Gujarat soils (nearly double the ~13% national benchmark) because high-pH calcareous soils in Saurashtra and North Gujarat lock iron into plant-unavailable ferric forms96. Multi-nutrient deficiencies also cluster heavily: over half of Gujarat's sampled soils test short in both S and Zn, and more than 20% of sites across nine Gujarat districts"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p24::5",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 24",
+    "text": " orms96. Multi-nutrient deficiencies also cluster heavily: over half of Gujarat's sampled soils test short in both S and Zn, and more than 20% of sites across nine Gujarat districts suffer combined Zn + Fe deficiency alongside elevated three-nutrient S + Zn + Fe gaps94. (Note: Comprehensive state-specific 2024–25 SHC deficiency percentages for Gujarat's N, P, K, Zn, and B were not separately itemized in the available 2026 ICRIER"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p25::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 25",
+    "text": " summary13.) Because roughly 41% of Indian farmland is alkaline (pH >7.5, widespread across Gujarat and northwestern states) while 25% is acidic (pH <6.5), managing pH—and using foliar sprays such as 1%–2% ferrous sulphate or organic Farm Yard Manure chelation on calcareous ground—frequently outperforms heavy soil-applied doses13. Hydrogeology and Groundwater Stress Water availability governs cropping intensity and crop value more tightly than any other input. Nationally, the CGWB's Dynamic Ground Water Resources Assessment, 2025 tells two simultaneous stories. On the positive side, annual groundwater recharge rose from 432 BCM in 2017 to 448.52 BCM in 2025 (annual extractable resource: 407.75 BCM), the share of \"Safe\" assessment units climbed from 62.6% to 73.14% (4,946 of 6,762 units), and \"Over-Exploited\" units fell from 17.2% to 10.80% (730 units)98. On the risk side, total extraction still edged higher to 247.22 BCM (60.63% national extraction stage), with agriculture consuming"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p25::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 25",
+    "text": " d\" units fell from 17.2% to 10.80% (730 units)98. On the risk side, total extraction still edged higher to 247.22 BCM (60.63% national extraction stage), with agriculture consuming 87% (215.10 BCM)—far above the 69% global agricultural share—and severe over-extraction persists across Punjab (156.36% stage; 72.55% of units over-exploited), Rajasthan (147.11%), and Haryana (136.75%)93. Gujarat relies on groundwater for irrigation even more heavily than the national average. In 2025, Gujarat extracted 14.33 BCM (up 3.4% from 13.86 BCM in 2024) against 25.61 BCM of annual extractable resources, lifting the statewide stage of extraction from 54.21% to 55.95%—with 92.5% (13.25 BCM) pumped for irrigation (compared to 0.88 BCM domestic and 0.20 BCM industrial)14. Two physical features make Gujarat's aquifers fragile: monsoon rainfall generates more than 70% of annual recharge (27.58 BCM total), and nearly 60% of the state sits over hard rock formations with limited storage capacity14. Out of"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p25::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 25",
+    "text": " e: monsoon rainfall generates more than 70% of annual recharge (27.58 BCM total), and nearly 60% of the state sits over hard rock formations with limited storage capacity14. Out of 252 assessment units, 181 are Safe, 31 Semi-Critical, 3 Critical, 25 Over-Exploited, and 12 Saline—meaning 28.2% of units are stressed or saline, and 14 units deteriorated into worse categories between 2024 and 2025 (versus 11 that improved)14. North Gujarat's deep alluvial aquifers remain the epicenter—Banaskantha (121.47%, with 8 of 14 units over-exploited including Dantiwada, Deesa, Palanpur, and Tharad), Patan (118.57%, up from 101% in 2017), Gandhinagar (111.28%), and Mahesana (108.74%)—while half of Rajkot's units are over-exploited and semi-critical stress is expanding across Sabarkantha (75%), Ahmedabad (72.74%; Urban unit 93.76% Critical), Devbhumi Dwarka (70%), Amreli, Vadodara, Kheda, and Tapi14. 3.2 Gujarat's Water Adaptation Engine: Micro-Irrigation, Surface Canals, and Salinity Defense"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p25::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 25",
+    "text": " ban unit 93.76% Critical), Devbhumi Dwarka (70%), Amreli, Vadodara, Kheda, and Tapi14. 3.2 Gujarat's Water Adaptation Engine: Micro-Irrigation, Surface Canals, and Salinity Defense Confronted with chronic aridity, Gujarat constructed a multi-tiered water management architecture combining micro-irrigation, inter-basin surface transfers, decentralized check dams, and coastal salinity defenses. Together, these interventions helped lift Gujarat's Gross Irrigated Area to 70.20% of total cropped area in 2022–23(P) (Directorate of Economics and Statistics, GoG)—up dramatically from roughly one-third two decades earlier—while India's national irrigated share of operated area climbed from 48.73% (2015–16) to 62.76% (2021–22)4."
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p26::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 26",
+    "text": " Administered by the Gujarat Green Revolution Company (GGRC) since May 2005, Gujarat's Micro Irrigation Scheme reached 24.34 lakh hectares across 15.76 lakh farmers through March 2025 (including 1.20 lakh ha added in 2024–25), disbursing ₹8,864.25 crore in combined state (₹5,538.78 crore) and central (₹3,325.47 crore) subsidies and placing Gujarat third nationwide104. Subsidies scale up to 80% (up to ₹80,000/ha) for small and marginal farmers in groundwater dark zones and 90% (up to ₹1,00,000/ha) for SC/ST farmers, reinforced by"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p27::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 27",
+    "text": " priority agricultural power connections and five-year supplier maintenance105. Evaluations synthesized by CEEW (2025) and NABARD (2024) document compelling farm-level returns: water savings up to 70%–80%, electricity savings of 25%–77% (worth ₹42,242–₹45,838 per season on a 5 hp pump and ₹63,363–₹68,757 on a 7.5 hp pump), and steep yield increases across cotton (+114% under drip versus flood), pomegranate (+97%), papaya (+77%), vegetables (44%–63%), and Gujarat's 2.11 lakh ha of micro-irrigated potatoes104. Yet Banaskantha reveals a vital hydrological caution: despite leading Gujarat in micro-irrigation adoption (4.77 lakh ha), Banaskantha records massive groundwater irrigation (9.68 lakh ha gross irrigated area in 2023–24, including 7.08 lakh ha from wells and tubewells) alongside the state's highest aquifer extraction rate (121.47%)14. As CEEW's 2025 Gujarat study emphasizes, field-level efficiency gains do not automatically translate into lasting aquifer recovery unless paired"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p27::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 27",
+    "text": " quifer extraction rate (121.47%)14. As CEEW's 2025 Gujarat study emphasizes, field-level efficiency gains do not automatically translate into lasting aquifer recovery unless paired with monitoring and demand management—because farmers often reinvest saved water into expanding irrigated area and multi-season cash cropping105. Three large-scale surface and decentralized initiatives complement micro-irrigation across the state: Sardar Sarovar Narmada Project (SSP) and SAUNI Yojana: Anchored by the 458-km Narmada Main Canal (carrying capacity 1,133 m³/s), the Sardar Sarovar Project was designed to irrigate 17.92 lakh ha in Gujarat (plus 2.46 lakh ha in Rajasthan) and generate 1,450 MW of hydropower, with a relatively low submergence-to-irrigated-area ratio of 1.65%108. State officials reported in 2023 that 32.48 lakh ha had been covered across Narmada branch and linked canal networks, though Chief Minister Bhupendra Patel informed the Gujarat Assembly in March 2025 that nearly 5,700 km"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p27::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 27",
+    "text": " .48 lakh ha had been covered across Narmada branch and linked canal networks, though Chief Minister Bhupendra Patel informed the Gujarat Assembly in March 2025 that nearly 5,700 km of distribution and sub-minor canals remained incomplete pending farmer land-consent partnerships108. To convey Gujarat's ~3 million acre-feet (3.7 km³) share of surplus monsoon Narmada floodwaters into drought-prone Saurashtra without open-canal land acquisition, the SAUNI Yojana built a 1,125-km underground pipeline network designed to fill 115 Saurashtra dams—though officials and independent critics point out the substantial recurring electricity costs required to run high-load pumping motors111. Participatory Check Dams and Sujalam Sufalam Jal Abhiyan (SSJA): Building on Saurashtra's 1990s community well-recharging and check-dam movement—pioneered by Shamjibhai Antala (\"Shyamjibhai Paniwala\"), grassroots innovator Bhanjibhai Mathukiya, and the Sardar Patel Participatory Water Conservation Project"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p27::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 27",
+    "text": " check-dam movement—pioneered by Shamjibhai Antala (\"Shyamjibhai Paniwala\"), grassroots innovator Bhanjibhai Mathukiya, and the Sardar Patel Participatory Water Conservation Project (favorably evaluated by IIM Ahmedabad in 2002)112—Gujarat launched the annual pre-monsoon Sujalam Sufalam Jal Abhiyan in 2018115. Official Gujarat Government figures state that over eight years through 2026, SSJA added 1,38,039 lakh cubic feet (~391 billion litres, or ~0.391 BCM) of surface water storage capacity—including 20,789 lakh cu ft across 13,315 works in 2026—while desilting 30,205 check dams, deepening 41,992 ponds, repairing 8,750 check dams, cleaning 80,793 km of canals and drains, and allowing farmers to spread excavated nutrient-rich silt on fields24. Independent trackers note, however, that these state-reported storage figures have not been independently audited, and Down To Earth field reporting in Saurashtra warned that government-built check dams sited without local hydrological scrutiny"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p27::5",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 27",
+    "text": " orage figures have not been independently audited, and Down To Earth field reporting in Saurashtra warned that government-built check dams sited without local hydrological scrutiny often underperform or silt up quickly119. Coastal Salinity Barriers and Bhungroo Rainwater Injection: Along Gujarat's 1,600-km coastline (including 1,125 km across Saurashtra and Kachchh), groundwater over-pumping pulls"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p28::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 28",
+    "text": " seawater inland into shallow aquifers34. The Salinity Ingress Prevention Circle (SIPC), Rajkot constructed 14 tidal regulators, 32 bandharas, 678 check dams, 220 km of spreading channels, and 397 recharge wells, storing 326.33 million cubic metres of sweet water, benefiting 87,997 hectares, and reclaiming over 44,000 hectares of saline land34. At the village level, NGO platforms such as the Coastal Salinity Prevention Cell (CSPC) and social enterprise Naireeta Services scaled Bhungroo—an open-source, women-owned subsoil rainwater injection system capable of storing up to 40 million litres of monsoon stormwater underground to dilute saline aquifers and enable up to seven months of dry-season farming122. Program documentation from UNFCCC Momentum for Change and Naireeta Services reports that Bhungroo reaches over 18,000 marginal farmers (96,000+ family members) and lifts typical participating family incomes from USD 210 to USD 700 annually with a three-year breakeven123. 3.3 Climate"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p28::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 28",
+    "text": " es over 18,000 marginal farmers (96,000+ family members) and lifts typical participating family incomes from USD 210 to USD 700 annually with a three-year breakeven123. 3.3 Climate Extremes, Land Fragmentation, Genetics, Markets, and Natural Farming Beyond soil and water, five structural and economic levers shape farm profitability and resilience across India and Gujarat. Climate Volatility and Weather Extremes: Rainfall variability across Gujarat rises from a 40% coefficient of variation in South Gujarat to an extreme 60.3% in the North-West Arid Zone35. Extreme weather shocks increasingly disrupt even high-performing horticultural clusters: Cyclone Biparjoy (June 2023) damaged 1.33 lakh hectares of crops and orchards—especially Kachchh dates and mangoes—causing an estimated ₹1,212.50 crore in agricultural and horticultural losses125; freak pre-monsoon storms and high winds repeatedly damage rabi crops and Little Rann salt harvests126; and warmer winters now threaten Gir Kesar mango"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p28::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 28",
+    "text": " and horticultural losses125; freak pre-monsoon storms and high winds repeatedly damage rabi crops and Little Rann salt harvests126; and warmer winters now threaten Gir Kesar mango flowering, which relies on sustained winter chill to induce uniform bloom127. Land Fragmentation, Women Farmers, and Mechanization: India's 11th Agriculture Census (reference year 2021–22, released December 9, 2026)—the country's first fully digital census using mobile apps and digitized land records—confirmed intensifying plot fragmentation128. Operational holdings jumped 14.78% from 146.45 million (2015–16) to 168.11 million across 161.99 Mha of operated area, pushing India's average farm size below one hectare for the first time to 0.96 ha (down from 1.08 ha in 2015–16 and 2.28 ha in 1970–71)103. Small and marginal holdings (<2 ha) now make up 88.44% of all farms, with marginal holdings (<1 ha) alone accounting for 71.54% of holdings while operating just 25.82% of net sown area103. Simultaneously, three"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p28::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 28",
+    "text": " <2 ha) now make up 88.44% of all farms, with marginal holdings (<1 ha) alone accounting for 71.54% of holdings while operating just 25.82% of net sown area103. Simultaneously, three positive structural shifts emerged: women's share of operational holdings surged from 13.96% to 19.50%, national cropping intensity climbed from 137% to 146% (gross cropped area reaching 211.39 Mha), and marginal farmers recorded the highest irrigation coverage (68.05% versus 50.05% for large farms)103. State-wise 11th Census landholding averages for Gujarat were not included in the December 2026 national summaries; in the 10th Census (2015–16), Gujarat's average operational holding stood at 1.88 ha—nearly double India's average—providing greater scale for drip systems and mechanization132. Nationally, farm power availability rose to roughly 3.05–3.93 kW/ha across 2024–25 studies (47%–55% mechanization versus 57% in China and 75% in Brazil), supported by 27,554 Custom Hiring Centres built between 2014–15"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p28::5",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 28",
+    "text": " ose to roughly 3.05–3.93 kW/ha across 2024–25 studies (47%–55% mechanization versus 57% in China and 75% in Brazil), supported by 27,554 Custom Hiring Centres built between 2014–15 and 2025–26 so smallholders can rent equipment rather than take on capital"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p29::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 29",
+    "text": " debt133. (While IIM Ahmedabad's 2023 study reported Ahmedabad district's farm power availability at 3.23 kW/ha, Gujarat's statewide average was omitted from the available summary137.) Seeds, Genetics, and Pest Resistance: Improved seeds pay dramatic dividends only when paired with disciplined pest and stress management. In North Gujarat's Banaskantha–Sabarkantha–Mehsana potato belt, widespread adoption of certified processor-grade varieties (Kufri Chipsona-3, Lady Rosetta, Atlantic)—far above India's 10%–15% national certified-seed rate—underpins yields of 29.5–34.1 t/ha11. Conversely, India's cotton sector illustrates the danger of genetic complacency: Pink Bollworm (Pectinophora gossypiella) evolved resistance to Bt cotton after farmers neglected non-Bt refuge plantings, inflicting heavy yield losses (exceeding 90% in severely hit northern pockets) and contributing to cotton acreage declines in Saurashtra districts such as Amreli and Rajkot138. Two science-backed responses are"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p29::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 29",
+    "text": " (exceeding 90% in severely hit northern pockets) and contributing to cotton acreage declines in Saurashtra districts such as Amreli and Rajkot138. Two science-backed responses are gaining ground. First, the five-year Mission for Cotton Productivity (launched 2025–26, targeting 498 lakh bales by 2031, alongside 2026–27 MSPs of ₹8,267/quintal for medium-staple and ₹8,667/quintal for long-staple cotton) is scaling High-Density Planting Systems (HDPS), which delivered ~40% yield gains in field demonstrations, and closer spacing (+32%)64. Second, ICAR-CSSRI (Karnal and Regional Research Station, Bharuch) bred salt-tolerant varieties specifically for Gujarat's coastal Vertisols: Gossypium herbaceum desi cotton G. Cot. 23 yields 1.7–1.82 t/ha even at soil salinities of 9.4–10.2 dS/m (generating ₹45,000–₹50,000/ha net income with a 1.8–2.0 benefit–cost ratio), while salt-tolerant wheat varieties KRL 210 and KRL 19 yield 3.60–3.95 t/ha at 5.9–7.2 dS/m where traditional varieties drop below"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p29::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 29",
+    "text": " /ha net income with a 1.8–2.0 benefit–cost ratio), while salt-tolerant wheat varieties KRL 210 and KRL 19 yield 3.60–3.95 t/ha at 5.9–7.2 dS/m where traditional varieties drop below 2.5 t/ha5. Markets, Agricultural Institutions, and Risk Buffers: Strong harvests fail farmers when market prices crash. Unjha's cumin trade in 2025–26 provides a vivid lesson: after 2023's price spike prompted a 25% sowing expansion in Gujarat, China boosted domestic cumin output and slashed imports from India from 38,721 tonnes (2024–25) to 9,271 tonnes (2025–26), driving Unjha's average traded value down from ~₹25,360/quintal (2023–24) to ~₹15,170/quintal (2025–26) even as arrival volume jumped more than one-third16. Institutional infrastructure therefore determines farm resilience. Nationally, e-NAM linked 1,656 mandis, 1.80 crore farmers, and 4,724 FPOs by March 2026; institutional agricultural credit reached ₹28.67 lakh crore (7.72 crore operative Kisan Credit Cards); and PM-KISAN disbursed ₹4.27"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p29::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 29",
+    "text": " .80 crore farmers, and 4,724 FPOs by March 2026; institutional agricultural credit reached ₹28.67 lakh crore (7.72 crore operative Kisan Credit Cards); and PM-KISAN disbursed ₹4.27 lakh crore across 22 instalments133. In Gujarat, institutional capacity rests on four regional State Agricultural Universities carved from erstwhile Gujarat Agricultural University in 2004—Anand Agricultural University (AAU), Junagadh Agricultural University (JAU), Navsari Agricultural University (NAU), and Sardarkrushinagar Dantiwada Agricultural University (SDAU)—alongside Kamdhenu University (founded 2009 for dairy, veterinary, and fisheries sciences) and district Krishi Vigyan Kendras143. For weather risk, after high private insurer premiums prompted Gujarat to customize coverage outside direct NCIP PMFBY enrollment in 2020, the state introduced the Mukhyamantri Kisan Sahay Yojana, offering calamity assistance of ₹20,000/ha (33%–60% crop loss) to ₹25,000/ha (>60% loss, capped at 4 ha)144. Natural"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p29::5",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 29",
+    "text": " 2020, the state introduced the Mukhyamantri Kisan Sahay Yojana, offering calamity assistance of ₹20,000/ha (33%–60% crop loss) to ₹25,000/ha (>60% loss, capped at 4 ha)144. Natural Farming (Prakritik Kheti) — Ecological Promise vs. Scientific Trade-Offs: Gujarat has become India's most visible testing ground for cow-based natural farming (Jeevamrut,"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p30::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 30",
+    "text": " Beejamrut, Acchadana mulching, and Whapasa soil-air moisture management), establishing the Gujarat Natural Farming Science University (GNFSU) at Halol (Panchmahal), declaring Dang India's first 100% natural farming district, subsidizing indigenous cow maintenance (₹900/month) and model farms (₹13,500), and reporting over 9.7 lakh adopting farmers as of June 202575. (Data Reconciliation Note: While Gujarat's state outreach tally cites >9.7 lakh participating farmers cumulatively, the central National Mission on Natural Farming portal records 30,487 registered farmers across 32 districts for FY 2026–27, reflecting stricter scheme-level cohort tracking148.) Independent agronomic assessments—including ICAR-NAARM (2020), NAAS Policy Paper 90, ICRIER/IIFSR trials, and peer-reviewed South Indian maize comparisons—underscore a nuanced trade-off151. Natural farming reliably improves soil biological activity, moisture retention, and benefit–cost ratios by slashing cash expenditure on"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p30::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 30",
+    "text": " mparisons—underscore a nuanced trade-off151. Natural farming reliably improves soil biological activity, moisture retention, and benefit–cost ratios by slashing cash expenditure on pesticides and fertilizers—performing best on low-input rainfed crops like millets or where certified chemical-free produce earns a price premium153. However, across intensive irrigated cereals and high-yielding hybrids, strict Zero Budget Natural Farming (ZBNF) without external organic manure routinely causes a \"transition dip\" in yields (dropping sharply in high-demand hybrids, such as a South Indian corn trial where ZBNF hybrid yields fell to 18.9% of chemical farming) and risks depleting soil nutrient reserves under continuous monocropping92. Because indigenous cattle numbers declined 6% in the 20th Livestock Census and cheap urea subsidies distort adoption economics, researchers emphasize Integrated Nutrient Management (INM)—combining Farm Yard Manure, compost, green manure, and Soil Health"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p30::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 30",
+    "text": " s and cheap urea subsidies distort adoption economics, researchers emphasize Integrated Nutrient Management (INM)—combining Farm Yard Manure, compost, green manure, and Soil Health Card-guided micro-doses—or backing natural-farming conversions with structured \"transition yield insurance\" rather than abrupt, unbuffered chemical withdrawal91. 4. Curated Abstracts of Essential Documentaries on Gujarat and Indian Agriculture Data tables describe soils and yields, while documentary films reveal the human labor, ecological ingenuity, and economic trade-offs behind India's food systems. Below are concise abstracts of the most notable documentaries focusing specifically on Gujarat, followed by landmark pan-India agrarian films. 4.1 Gujarat-Focused Documentaries My Name is Salt (2013) — Directed by Farida Pacha 92 min | India / Switzerland | Winner of 34 international awards including IDFA First Appearance (2013) and MIFF Best Feature Documentary (2016)157 Shot without voiceover narration or"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p30::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 30",
+    "text": " min | India / Switzerland | Winner of 34 international awards including IDFA First Appearance (2013) and MIFF Best Feature Documentary (2016)157 Shot without voiceover narration or formal interviews, Farida Pacha's visually striking observational documentary follows Sanabhai, his wife Devuben, and their Agariya salt-farming family across an entire eight-month season in Gujarat's Little Rann of Kutch—a 5,000 sq km flat, treeless saline desert157. Every autumn after monsoon floodwaters recede, thousands of families move onto the baked mud flats, sink wells to pump subsoil brine, compact evaporation pans by foot, and rake bright white salt crystals under searing heat—buying drinking water from weekly tankers and flashing mirrors across kilometers of desert to communicate with"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p31::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 31",
+    "text": " neighbors—before the next monsoon returns to turn their salt fields back into sea157. Although officially classified as mining rather than agriculture, the film vividly exposes the extreme frontier of Gujarat's saline landscape, where soil salt levels preclude crops and seasonal livelihoods face mounting threats from deeper brine tables (80–250 ft today versus 25–60 ft historically), freak cyclones, and exclusion from formal farmer disaster relief78. How Maldharis Find Freshwater Using Ancient Knowledge in Arid Banni (2026) — Directed by Marhaba Hilali Short Documentary (\"Where the Water Hides\") | Mongabay-India & ALT EFF Video Reporting Opportunity | Released September 2026161 Set in Kachchh's Banni Grasslands—where summer heat touches 50°C and deep groundwater is too saline to drink—this 2026 short documentary follows pastoralist Nabudo Halepotra and fellow Maldhari herders as they sustain their families and cattle using virdas161. Dug collectively in the dried beds of seasonal"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p31::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 31",
+    "text": " cumentary follows pastoralist Nabudo Halepotra and fellow Maldhari herders as they sustain their families and cattle using virdas161. Dug collectively in the dried beds of seasonal rainwater depressions (jheels), virdas harvest shallow pockets of potable freshwater floating above dense brackish aquifers162. The film examines how unpredictable rainfall, rising temperatures, unreliable piped water, and the invasive spread of Prosopis juliflora (gando baval) endanger this centuries-old community water technology—illustrating how Kachchh's pastoral livestock economy survives extreme arid salinity through micro-hydrogeology162. National Geographic Superfactories: Banas Dairy (c. 2018) — National Geographic India TV Documentary (~41 min) | Palanpur, Banaskantha, Gujarat163 Going inside Asia's largest cooperative dairy plant in Palanpur (Banaskantha), this documentary traces how farmers in an arid northern border district built a powerhouse rural supply chain86. Founded in 1969 through the"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p31::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 31",
+    "text": " dairy plant in Palanpur (Banaskantha), this documentary traces how farmers in an arid northern border district built a powerhouse rural supply chain86. Founded in 1969 through the leadership of Galbabhai Nanjibhai Patel and affiliated with GCMMF (Amul), Banas Dairy connects village shareholders across 1,200 cooperative societies, collecting 50 to 65 lakh litres of milk daily through automated village chilling, quality testing, cattle-feed plants, and industrial-scale dairy processing86. The film provides a clear visual window into Gujarat's strongest farm-income stabilizer: cooperative dairy procurement that converts dryland fodder and livestock into daily liquidity. Codex and India's White Revolution (2023) — UN Food and Agriculture Organization (FAO) Short Documentary | Shot in Anand, Gujarat167 Filmed in Anand, where Kaira district dairy farmers formed their historic cooperative in 1946, this FAO documentary chronicles how Operation Flood (1970–1996)—engineered by Dr. Verghese"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p31::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 31",
+    "text": " ed in Anand, where Kaira district dairy farmers formed their historic cooperative in 1946, this FAO documentary chronicles how Operation Flood (1970–1996)—engineered by Dr. Verghese Kurien, Tribhuvandas Patel, and dairy technologist H. M. Dalaya (who pioneered skim milk powder production from buffalo milk)—transformed India from a milk-deficit importer into the world's top milk producer57. The film highlights how international Codex Alimentarius hygiene and food-safety standards helped scale smallholder cooperative milk into trusted domestic and global products167. (Companion Historical Note: Although a narrative feature film rather than a documentary, Shyam Benegal's 1976 classic Manthan —crowdfunded by 500,000 Gujarat dairy farmers contributing ₹2 each, winner of the 1977 National Film Award,"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p32::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 32",
+    "text": " and restored for Cannes Classics in 2024—remains indispensable for understanding the grassroots social struggle behind the Anand cooperative model57.) Drowned Out (2002) — Directed by Franny Armstrong & A Narmada Diary (1995) — Directed by Anand Patwardhan and Simantini Dhuru Feature Documentaries | 75 min (UK/India, BIFA Best Documentary Nominee) & 57 min (India)171 Viewed together, these two landmark documentaries offer the necessary human and ecological counterpoint to Gujarat's Narmada canal engineering achievements. A Narmada Diary documents the 1990–1993 mobilization of the Narmada Bachao Andolan against the Sardar Sarovar Dam, debating whether urban and downstream water gains justified displacing an estimated 200,000 rural and tribal residents across Madhya Pradesh, Maharashtra, and Gujarat172. Shot over three years on solar-charged cameras, Drowned Out follows tribal medicine man Luhariya Sonkaria and the Adivasi farming village of Jalsindhi (30 miles upstream in Madhya"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p32::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 32",
+    "text": " Shot over three years on solar-charged cameras, Drowned Out follows tribal medicine man Luhariya Sonkaria and the Adivasi farming village of Jalsindhi (30 miles upstream in Madhya Pradesh) through rallies, hunger strikes, Supreme Court hearings, and rising reservoir waters as residents reject poor resettlement land—featuring author Arundhati Roy questioning who captures mega-dam benefits171. Both films spotlight the central trade-off of large-scale Indian irrigation: bringing drought security downstream often carries severe upstream social costs. Bhungroo: Women for Results (UNFCCC) & Gujarat Water Crisis: Hope & Truth (2026) Short Documentaries | UNFCCC Momentum for Change & Girganga Parivar Trust123 The UNFCCC short documentary profiles Naireeta Services' women-owned Bhungroo rainwater-injection initiative in waterlogged and drought-prone pockets of Gujarat, showing how five-woman collectives of landless and marginal farmers gain technical mastery and legal ownership over"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p32::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 32",
+    "text": " n initiative in waterlogged and drought-prone pockets of Gujarat, showing how five-woman collectives of landless and marginal farmers gain technical mastery and legal ownership over underground stormwater storage—desalinating local groundwater and opening a second cropping season123. Pairing with it, the 2026 grassroots documentary Gujarat Water Crisis: Hope & Truth traces the alarming fall of Saurashtra and Gujarat groundwater levels from 50–100 feet historically to 2,000-foot borewells today, documenting community- and diaspora-backed check-dam recharge efforts177. 4.2 Pan-India Agricultural Documentaries Nero's Guests: The Age of Inequality (2009) — Directed by Deepa Bhatia 55–56 min | India / Finland | IDFA Premiere, Two MIFF Awards (incl. FIPRESCI), John Abraham National Award178 Filmed over five years, Nero's Guests follows Rural Affairs journalist P. Sainath through India's distressed cotton and dryland farming villages (primarily in Maharashtra) to examine the structural"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p32::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 32",
+    "text": " years, Nero's Guests follows Rural Affairs journalist P. Sainath through India's distressed cotton and dryland farming villages (primarily in Maharashtra) to examine the structural roots of over 200,000 farmer suicides during the preceding decade178. Combining candid family testimonies—including bereaved widows, indebted cotton farmers, and award-winning progressive cultivators crushed by credit failure—with Sainath's speeches to urban students, the title recalls Roman historian Tacitus's account of Nero burning prisoners for light while his guests stood watching, challenging India's urban public and media over rural indifference179. Bitter Seeds (2011) — Directed by Micha X. Peled"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p33::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 33",
+    "text": " 87–88 min | USA / India | 18 International Awards including IDFA Green Screen Award & Oxfam Global Justice Award183 Concluding Micha Peled's Globalization Trilogy (after Store Wars and China Blue), Bitter Seeds traces global cotton garment supply chains back to rainfed black-soil farms in Vidarbha, Maharashtra185. Interweaving two personal stories—cotton farmer Ram Krishna gambling on a single monsoon to save his mortgaged plot, and 18-year-old Manjusha Amberwar challenging village tradition to become a journalist after her father's suicide—the film examines how expensive Bt cotton seeds, agrochemical input loans, pest attacks, and informal moneylending collided in unirrigated cotton tracts185. The Seedkeepers (2005) — Directed by Farida Pacha 30 min | India | PSBT / Doordarshan | Winner, 2006 Indian National Film Award159 Years before My Name is Salt, Farida Pacha documented a hopeful dryland alternative in semi-arid Andhra Pradesh: Dalit women farmers organizing community seed"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p33::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 33",
+    "text": " ational Film Award159 Years before My Name is Salt, Farida Pacha documented a hopeful dryland alternative in semi-arid Andhra Pradesh: Dalit women farmers organizing community seed banks to preserve resilient indigenous millets, pulses, and oilseeds189. The film demonstrates how collective seed sovereignty, biodiversity, and chemical-free farming strengthened household food security and transformed women's standing in their villages189. Farming the Revolution (Inquilab Di Kheti, 2024) — Directed by Nishtha Jain and Akash Basumatari 105 min | India / France / Norway | Winner, Best International Feature Documentary at Hot Docs 2024191 Shot across two harvest cycles during the COVID-19 pandemic, Farming the Revolution offers an intimate, ground-level record of the 2020–21 year-long farmers' movement encamped on Delhi's borders against three federal farm-marketing laws191. Following participants such as articulate sisters Veerpal and Beant and young farmer Gurbaz Sangha, the documentary"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p33::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 33",
+    "text": " on Delhi's borders against three federal farm-marketing laws191. Following participants such as articulate sisters Veerpal and Beant and young farmer Gurbaz Sangha, the documentary captures the self-organized protest camps, debates over Minimum Support Prices (MSP) and market regulation, grueling seasonal weather, and the eventual repeal of the laws191. The Seeds of Vandana Shiva (2021) — Directed by Camilla Denton Becket and James Becket 82 min | Australia / USA195 This biographical documentary traces physicist-turned-agroecologist Dr. Vandana Shiva's journey from the 1970s Himalayan Chipko forest-protection movement to founding her seed-saving network and campaigning internationally against multinational GMO seed patents and agrochemical monocultures195. (Viewing Note: Academic media scholarship observes that the documentary adopts an explicitly advocacy-centered portrait without presenting counter-perspectives from mainstream agricultural science, making it best paired with"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p33::4",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 33",
+    "text": " serves that the documentary adopts an explicitly advocacy-centered portrait without presenting counter-perspectives from mainstream agricultural science, making it best paired with empirical ICAR/economic research197.) Mitti: Back to Roots (2018) — Directed by Anshul Sinha 90–120 min | Hindi with English subtitles | Crowd-Funded Research Docudrama198 Developed from eight months of field research across 250 villages in Andhra Pradesh, Telangana, Maharashtra, and Punjab—mentored by agricultural scientist Dr. G. V. Ramanjaneyulu of Hyderabad's Centre for Sustainable Agriculture—this crowd-funded"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p34::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 34",
+    "text": " docudrama follows fictional scientist Ekta Singh as she investigates 27 systemic causes of farmer distress (debt, monocropping, input inflation, middlemen, and mental health) and highlights real multi-crop and organic transitions modeled on Telangana's organic Enabavi village198. Archival Classics and Decentralized Watershed Films (Films Division & Paani Foundation) For historical perspective on Indian agricultural policy, the Films Division of India archives preserve Warabandi (1979) (showing how rotational canal-water scheduling resolved irrigation disputes in northern India)202, Revolution Indian Agriculture (1989, Dir. D. Gautaman)203, and For Hunger and Poverty Free World — M. S. Swaminathan (2017, Dir. K. Jayadev) (profiling the architect of India's Green Revolution)204. Meanwhile, although set in neighboring Maharashtra, Paani Foundation's Satyamev Jayate Water Cup documentaries (The Battle Against Drought and Water Cup 2018/2019 Journey) vividly depict village-led watershed"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p34::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 34",
+    "text": " eighboring Maharashtra, Paani Foundation's Satyamev Jayate Water Cup documentaries (The Battle Against Drought and Water Cup 2018/2019 Journey) vividly depict village-led watershed engineering—continuous contour trenches (7,006 km), compartment bunding (14,960 km), and voluntary community labor that the foundation reports created over 550 billion litres of water storage capacity—offering a compelling western-India parallel to Saurashtra's check-dam movement205. Documentary Title Geographic Focus Director / Producer & Year Format & Runtime Core Agricultural / Ecological Theme My Name is Salt Little Rann of Kutch, Gujarat Farida Pacha (2013)157 Feature Documentary (92 min)157 Extreme saline landscape, Agariya salt-farming labor, monsoon hydrology157 How Maldharis Find Freshwater... Banni Grasslands, Kachchh, Gujarat Marhaba Hilali / Mongabay-Indi a & ALT EFF (2026)162 Short Documentary16 2 Indigenous virda shallow freshwater wells atop saline aquifers; pastoral resilience162"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p34::3",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 34",
+    "text": " , Kachchh, Gujarat Marhaba Hilali / Mongabay-Indi a & ALT EFF (2026)162 Short Documentary16 2 Indigenous virda shallow freshwater wells atop saline aquifers; pastoral resilience162 Superfactorie s: Banas Dairy Banaskantha (Palanpur), National Geographic TV Documentary Arid-zone farmer dairy"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p35::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 35",
+    "text": " Gujarat India (c. 2018)163 (~41 min)164 cooperative scale, cold chain & Amul value network86 Codex and India's White Revolution Anand, Gujarat & India UN FAO (2023)167 Short Documentary16 7 Operation Flood, Anand Pattern cooperatives, global dairy quality standards167 Drowned Out & A Narmada Diary Narmada Valley (Gujarat, MP, MH) Franny Armstrong (2002); Patwardhan & Dhuru (1995)171 Feature Docs (75 min; 57 min)171 Sardar Sarovar Dam trade-offs: upstream tribal displacement vs. downstream irrigation174 Bhungroo & Gujarat Water Crisis North Gujarat & Saurashtra, Gujarat UNFCCC / Naireeta Services; Girganga Parivar Trust (2026)123 Short Documentaries 123 Women-owne d aquifer injection wells vs. deepening borewells and check dams123 Nero's Guests Rural India (esp. Maharashtra) Deepa Bhatia (2009)179 Documentary (55–56 min)179 Agrarian debt, cotton distress, rural-urban inequality via P. Sainath's reporting179 Bitter Seeds Vidarbha, Maharashtra (India) Micha X. Peled (2011)183 Feature"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p35::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 35",
+    "text": " tary (55–56 min)179 Agrarian debt, cotton distress, rural-urban inequality via P. Sainath's reporting179 Bitter Seeds Vidarbha, Maharashtra (India) Micha X. Peled (2011)183 Feature Documentary (87–88 min)184 Rainfed Bt cotton economics, seed/chemical debt cycles,"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p36::1",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 36",
+    "text": " global textile chain185 The Seedkeepers Andhra Pradesh (India) Farida Pacha / PSBT (2005)189 Short Documentary (30 min)189 Dalit women's community seed banks, dryland biodiversity, agroecology189 Farming the Revolution Punjab, Haryana, Delhi Borders (India) Nishtha Jain & Akash Basumatari (2024)191 Feature Documentary (105 min)191 2020–21 farmers' protest, MSP security, farm marketing laws, farmer agency191 The Seeds of Vandana Shiva Uttarakhand & Pan-India Camilla & James Becket (2021)195 Feature Documentary (82 min)195 Seed sovereignty, ecofeminism, resistance to agrochemical/ GMO monopolies195 Mitti: Back to Roots AP, Telangana, MH, Punjab (India) Anshul Sinha (2018)198 Research Docudrama (90–120 min)198 27 systemic causes of farmer distress; multi-cropping and organic village models198 Warabandi / M. S. Swaminathan Pan-India Films Division of India (1979; 2017)202 Archival Docs202 Canal water rotation governance and India's Green Revolution transformation"
+  },
+  {
+    "id": "pdf::India Aur Gujarat Krishi Vishleshan.pdf::p36::2",
+    "type": "pdf",
+    "source": "India Aur Gujarat Krishi Vishleshan.pdf",
+    "location": "Page 36",
+    "text": " waminathan Pan-India Films Division of India (1979; 2017)202 Archival Docs202 Canal water rotation governance and India's Green Revolution transformation"
+  }
+]

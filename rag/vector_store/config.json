@@ -1,0 +1,7 @@
+{
+  "embed_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "dimension": 384,
+  "total_chunks": 259,
+  "csv_chunks": 161,
+  "pdf_chunks": 98
+}

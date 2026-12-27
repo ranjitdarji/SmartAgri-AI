@@ -1,8 +1,9 @@
 venv/
---pycache__/
+__pycache__/
 *.pyc
+.env
 .env/
+.streamlit/secrets.toml
 data/
 models/*.h5
 models/*.pth
-.env
